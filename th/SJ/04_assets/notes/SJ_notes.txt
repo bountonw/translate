@@ -28,5 +28,14 @@
 {SJ 104.8} | He had lost the presence of His Father. | พระองค์ไม่สามารถสัมผัสได้ถึงการสถิตอยู่ด้วยของพระบิดา | No satisfactory proposal was given.
 {SJ 105.4} | His beams of light, love, and glory | แสงรัศมีแห่งความรัก | All three parts are there idiomatically.
 {SJ 117.7} | A satanic fury | ความเกรี้ยวกราดเยี่ยงปีศาจ | The translator ruled that the wording stands; do not raise it again.
+{SJ 119.2} | sell his Lord | พระอาจารย์ | The translator kept it: Judas was Christ's disciple, so พระอาจารย์ names the bond he betrayed.
+{SJ 121.1} | his guilty conscience | ความรู้สึกผิดที่ฟ้องเขาอยู่ | A guilty conscience is guilt, and ที่ฟ้องเขาอยู่ gives it the conscience's work of accusing.
+{SJ 121.3} | his Lord's betrayal | การทรยศพระอาจารย์ของตน | The translator kept it: Judas was Christ's disciple, so พระอาจารย์ names the bond he betrayed.
+{SJ 122.5} | Calvary | คาลวารี | The clause that follows, ซึ่งเป็นสถานที่ที่พวกเขาจะตรึงพระองค์บนไม้กางเขน, tells the reader what Calvary is.
+{SJ 123.6} | And they began to accuse Him, saying | ฟ้องขึ้นว่า | The translator chose it: ขึ้น marks the start of speaking, as in พูดขึ้นว่า, and so carries "began".
+{SJ 125.3} | Render therefore unto Caesar | “ของของซีซาร์จงถวายแด่ซีซาร์” | The English keeps "therefore" only because it quotes the sentence from its start; Thai has no such need, and เพราะฉะนั้น does not fit the flow of the chapter here.
+{SJ 126.1} | he saw that his soul was stirred by conviction | ท่านเห็นตัวเองชัดเจนและรู้อยู่แก่ใจว่าตนผิด | The translator chose this idiomatic recast over the forms of the row "conviction of sin": "It need to read well and the reader needs to get it."
+{SJ 127.1} | a heathen judge | ผู้พิพากษาที่เป็นคนนอกศาสนา | The translator ruled that the wording stands; the Thai and Lao glossaries settle heathen; do not raise it again.
+{SJ 127.3} | the censure of the Roman government | อำนาจการปกครองของโรม | The translator's own wording, given when asked whether โรม or โรมัน stands here; do not raise it again.
 {SJ 176.4} | Again thousands believed | คนจำนวนมาก | "Thousands" is the author's word for a great many people, not a count.
 {SJ 184.8} | There the heavenly Shepherd leads His flock | เหมือนดังผู้เลี้ยงแกะนำฝูงแกะของตน | The simile is literature; the title written in would read as a clunky textbook.

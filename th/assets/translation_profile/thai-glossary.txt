@@ -544,6 +544,11 @@
 | fold, sheepfold (John 10:1, 16; God's fold, His people) | คอกแกะ / คอก | [CHECK] คอก alone beside แกะ; quotations follow their version, as ฝูงเดียว at ยอห์น 10:16; นอกคอก means outcast. ยอห์น 10:1, ยอห์น 10:16, เยเรมีย์ 30:17, PP 190.3, SJ 76.6, SJ 77.1 |
 | flock (Christ's or God's people: His flock, the flock of God; Luke 12:32, Acts 20:28, 1 Peter 5:2) | ฝูงแกะ | [CHECK] THSV's word for His people as sheep; quotations follow their version; flocked falls outside. ลูกา 12:32, กิจการ 20:28, 1 เปโตร 5:2, PP 191.2, PP 191.4, SJ 75.1, SJ 75.8, SJ 76.2 |
 | flock, flocks (literal: sheep in the field; the patriarchs' and Israel's flocks and herds) | ฝูงแกะ / ฝูงแพะแกะ / ฝูงสัตว์ / ฝูงปศุสัตว์ | Reference only; ฝูงแกะ for sheep; ฝูงแพะแกะ as THSV for mixed flocks; ฝูงสัตว์ with herds. ลูกา 2:8, ปฐมกาล 13:5, PP 132.1, PP 156.1, PP 177.2, PP 190.2, SJ 16.1 |
+| judgment hall, hall of judgment, hall of justice (Pilate's praetorium) | กองบัญชาการ / อาคารบัญชาการ | THSV ยอห์น 18:28 กองบัญชาการปรีโทเรียม; TNCV วังของผู้ว่าการ |
+| thirty pieces of silver | เงินสามสิบเหรียญ / เหรียญเงิน | THSV มัทธิว 27:3; TNCV มัทธิว 26:15 เหรียญเงินสามสิบเหรียญ |
+| false witness, false witnesses | พยานเท็จ / คนที่ให้การเท็จ | THSV and TNCV มัทธิว 26:60 |
+| tribute (to Caesar) | ส่วย / ภาษี | THSV ส่วย, TNCV ภาษี; a quotation keeps its version. มัทธิว 22:17 |
+| judgment seat, throne of judgment | บัลลังก์พิพากษา | THSV ยอห์น 19:13; TNCV มัทธิว 27:19 |
 
 ## 2. Proper nouns
 
@@ -700,7 +705,7 @@
 | Hivite, Hivites | ชาวฮีไวต์ | [CHECK] DA 3.K and TNCV's form; THSV, TH1971 and TKJV write คนฮีไวต์ |
 | Kenite, Kenites | ชาวเคไนต์ | [CHECK] DA 3.K and TNCV's form; THSV คนเคไนต์ |
 | Barachias | เบเรคียาห์ | [CHECK] THSV มัทธิว 23:35 |
-| Herod (the Great, Matthew 2) | เฮโรด | [CHECK] THSV's spelling; กษัตริย์เฮโรด or bare เฮโรด. มัทธิว 2:1, SJ 23.7, SJ 25.1 |
+| Herod (the Great, Matthew 2; Antipas, Luke 23) | เฮโรด | [CHECK] THSV's spelling; กษัตริย์เฮโรด or bare เฮโรด. มัทธิว 2:1, ลูกา 23:7, SJ 23.7, SJ 25.1 |
 | Herodians | กลุ่มผู้สนับสนุนเฮโรด | [CHECK] TNCV มัทธิว 22:16, มาระโก 3:6, 12:13; THSV พวกเฮโรด, พรรคพวกของเฮโรด |
 | Herodias | นางเฮโรเดียส | [CHECK] THSV มัทธิว 14:3; นาง at 5 of its 6 verses |
 | Mary (mother of Jesus) | มารีย์ / นางมารีย์ | [CHECK] Bare in her own story, as โยเซฟ; นางมารีย์ where a passage refers back to her. ลูกา 2:5, SJ 13.1, SJ 13.2 |
@@ -723,6 +728,7 @@
 | Samaria | สะมาเรีย / แคว้นสะมาเรีย | [CHECK] THSV's spelling, ยอห์น 4:4. PP 412.3, SJ 53.6 |
 | Jericho | เยรีโค / เมืองเยรีโค | [CHECK] THSV's spelling, ลูกา 10:30. PP 369.1, SJ 63.6 |
 | Angel of Death (Josef Mengele's nickname) | เทวทูตแห่งความตาย | A historical nickname, not the biblical angel; the destroying angel keeps ทูตมรณะ. |
+| Caesar (the Roman emperor) | ซีซาร์ / จักรพรรดิซีซาร์ | THSV's spelling; จักรพรรดิ may precede. มัทธิว 22:21, ลูกา 23:2 |
 
 ## 3. Spelling
 
