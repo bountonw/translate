@@ -133,3 +133,17 @@ Detail: this entry. Medium.
 The PP chapters use #italic[...] at about 60 sites, confirmed against the English print edition in September 2026. th/PP has no template yet, and a Typst build stops at the first #italic until one defines it; the definition to copy is in th/SC/04_assets/template/components.typ. The translator ruled the build out of scope for now.
 
 Detail: this entry. Trivial, when the template is created.
+
+## 7. kiss: จุบ at 5 PP sites
+
+The Royal Institute dictionary (2554) defines the two words apart: "จุบ ก. เอาปากดูดโดยเร็วและแรง, อาการที่ปลาทำอย่างนั้น เรียกว่า ปลาจุบ." and "จูบ ก. เอาจมูกสัมผัสสูดแสดงความรักหรือความใคร่." So จุบ is not a spelling of จูบ, although TKJV writes จุบ at all 46 KJV kiss verses and TH1940 and TH1971 at 42. The translator ruled during SJ17 terms work: Judas's kiss takes จูบคำนับ, and whether a bare จูบ stands depends on the sentence. PP writes จุบ for a kiss at these sites; decide each, weighing that a quotation follows the book's own spelling, not the version's.
+
+| Anchor | Current | Kind |
+|---|---|---|
+| {PP 198.4} | กอดและซบหน้าลงที่คอ จุบเขา ต่างก็ร้องไห้ | TH1971 quotation of ปฐมกาล 33:4 |
+| {PP 231.1} | โยเซฟจึงจุบพี่ชายทั้งปวงและร้องไห้ | TH1971 quotation of ปฐมกาล 45:15 |
+| {PP 234.4} | เมื่อเข้ามาใกล้ ยาโคบก็จุบกอด | narration; THSV ปฐมกาล 48:10 writes กอดจูบ |
+| {PP 610.1} | และจุบท่านแล้วกล่าวว่า | TKJV quotation of 1 ซามูเอล 10:1 |
+| {PP 729.4} | ท่านจะยื่นมือออกจับคนนั้นไว้และจุบเขา | TH1971 quotation of 2 ซามูเอล 15:5 |
+
+Detail: ~/claude-sandbox/sj-audit/sj17-18-study-kiss.md, tables 1 and 2; the kiss rows of th/assets/translation_profile/thai-glossary.txt on the SJ-qa1 branch. Small.
