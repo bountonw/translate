@@ -11,7 +11,8 @@ the range, and the whole spelling table; 3 the rows of thai-names.tsv whose
 English name occurs; 4 the verse picks of pass 1 for the range, from
 ~/claude-sandbox/da-audit/DANN-verses.tsv, with the picked version's text and
 the alternative where the call was close, and whether the citation is hidden
-(DA 3.D); 5 thai-profile.txt whole and section 3 of th/DA/CLAUDE.md; 6 the PP
+(DA 3.D); 5 thai-profile.txt whole and the DA book rules, section 3 of
+the command /th-DA; 6 the PP
 style samples of th/DA/04_assets/pp_samples.txt, English and Thai; 7 the Thai
 already in the chapter before the range. The 2023 print never enters the
 packet. Chapter 0 is the preface; without --range the whole chapter is the batch.
@@ -28,27 +29,19 @@ from da_common import (ROOT, PROJECT, SANDBOX, PROFILE, NAMES, GLOSSARY, chapter
                        glossary_rows, SUBTITLE_LINE)
 
 SAMPLES = PROJECT / "04_assets" / "pp_samples.txt"
-DA_CLAUDE = PROJECT / "CLAUDE.md"
+# The rules of this book stand in section 3 of the command /th-DA, as every project keeps its rules in its
+# command: title, Bible versions, citations, names. Their lines keep the numbers 3.A, 3.B and on, because
+# agents and markers cite them, as "DA 3.D".
+BOOK_RULES = Path("/etc/claude-code/.claude/skills/th-DA/SKILL.md")
 
 
 def head_regex(head):
-    """"trial (God testing)" -> a regex for the word "trial" and its inflections.
-
-    A head with several alternatives, as "Infinite One, the; Infinite, the (title
-    for God)" or "incarnation (of Christ), incarnate", matches any of them: the
-    parentheses are dropped, the head is split at ";" and ",", an article left
-    alone by the split ("the") is dropped, and a token with no word character
-    ("…") is dropped."""
-    plain = re.sub(r"\([^)]*\)", " ", head)
-    alts = []
-    for alt in re.split(r"[;,]", plain):
-        words = [w for w in re.split(r"\s+", alt.strip()) if re.search(r"\w", w)]
-        if not words or words in (["the"], ["a"], ["an"]):
-            continue
-        alts.append(r"\b" + r"\s+".join(re.escape(w) + r"\w*" for w in words))
-    if not alts:
+    """"trial (God testing)" -> a regex for the word "trial" and its inflections."""
+    base = re.split(r"\(|,", head)[0].strip()
+    words = [w for w in re.split(r"\s+", base) if w]
+    if not words:
         return None
-    return re.compile("|".join(alts), re.I)
+    return re.compile(r"\b" + r"\s+".join(re.escape(w) + r"\w*" for w in words), re.I)
 
 
 def section_of(text, number):
@@ -168,7 +161,8 @@ def main():
         L.append("")
 
     L += ["## 5. The rules", "", "### thai-profile.txt", "", PROFILE.read_text(encoding="utf-8").rstrip(), "",
-          "### th/DA/CLAUDE.md section 3", "", section_of(DA_CLAUDE.read_text(encoding="utf-8"), 3), ""]
+          "### The DA book rules (the command /th-DA, section 3)", "",
+          section_of(BOOK_RULES.read_text(encoding="utf-8"), 3), ""]
 
     L += ["## 6. Style samples from PP", ""]
     index, picks_pp = pp_index()
