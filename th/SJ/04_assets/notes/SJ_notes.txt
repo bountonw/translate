@@ -37,5 +37,7 @@
 {SJ 126.1} | he saw that his soul was stirred by conviction | ท่านเห็นตัวเองชัดเจนและรู้อยู่แก่ใจว่าตนผิด | The translator chose this idiomatic recast over the forms of the row "conviction of sin": "It need to read well and the reader needs to get it."
 {SJ 127.1} | a heathen judge | ผู้พิพากษาที่เป็นคนนอกศาสนา | The translator ruled that the wording stands; the Thai and Lao glossaries settle heathen; do not raise it again.
 {SJ 127.3} | the censure of the Roman government | อำนาจการปกครองของโรม | The translator's own wording, given when asked whether โรม or โรมัน stands here; do not raise it again.
+{SJ 134.5} | He was a degraded ruffian and a murderer. | ซึ่งเป็นอันธพาลและฆาตกร | The translator kept it: อันธพาล already names a vile man, and no fact changes.
+{SJ 138.9} | hide us from the face of Him | จงซ่อนเราไว้ให้พ้นจาก | The translator kept it without the space THSV prints after จงซ่อนเราไว้; the reading does not change.
 {SJ 176.4} | Again thousands believed | คนจำนวนมาก | "Thousands" is the author's word for a great many people, not a count.
 {SJ 184.8} | There the heavenly Shepherd leads His flock | เหมือนดังผู้เลี้ยงแกะนำฝูงแกะของตน | The simile is literature; the title written in would read as a clunky textbook.
