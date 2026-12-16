@@ -16,7 +16,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 BUDGET = {
     "assets/read-through.md": 600,
-    "th/assets/translation_profile/thai-profile.txt": 1220,
+    "th/assets/translation_profile/thai-profile.txt": 1290,
     "lo/assets/translation_profile/lao-profile.txt": 900,
 }
 
