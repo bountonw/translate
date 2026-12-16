@@ -60,6 +60,7 @@ for n, s in docs.items():
         except ET.ParseError as e:
             problems.append(f'{n}: not well formed: {e}')
     for label, pat in (('Thai digits', '[\u0e50-\u0e59]'), ('soft hyphens', '\u00ad|&shy;|&#173;'),
+                       ('no-break spaces', '\u00a0|&nbsp;|&#160;'),
                        ('format characters', '[\u200b-\u200f\u2060\ufeff]')):
         if re.search(pat, s):
             problems.append(f'{n}: {label}')
