@@ -503,6 +503,7 @@
 | appetite, appetites (the bodily craving that rules when indulged; plain hunger is rare) | ความอยาก / ความอยากฝ่ายเนื้อหนัง / ตามใจปาก / ความต้องการ | [CHECK] Context decides; ความอยากอาหาร only for plain hunger; the pair with passion has its own row. PP 101.3, PP 562.1, SJ 45.1, SJ 45.3 |
 | passion, passions (sinful desire of the fallen nature: lust, the lower or evil passions) | กิเลสตัณหา / ราคะตัณหา / ตัณหา / ตัณหาฝ่ายเนื้อหนัง / กิเลส / ความใคร่ / ความปรารถนาฝ่ายต่ำ | [CHECK] ราคะ and ความใคร่ where sexual; for anger or human feeling, never these: name the feeling. กาลาเทีย 5:24, PP 101.3, PP 159.1, PP 458.1, MB 141.3 |
 | appetite and passion, appetites and passions (the pair: the cravings and feelings of the body) | กิเลสตัณหา / ความต้องการและอารมณ์ | กิเลสตัณหา carries both where indulged; ความต้องการและอารมณ์ where ruled; เนื้อหนัง tail optional; order by sound. PP 45.2, PP 60.1, PP 67.3, PP 544.4 |
+| intemperance, intemperate (the vice: excess in eating and drinking, strong drink above all) | ไม่ประมาณตน / ไม่รู้จักประมาณตน / ไม่มีการประมาณตน / ไม่รู้จักบังคับตน / ไม่ยับยั้งชั่งใจ / ไม่รู้จักควบคุมตนเอง | [CHECK] ประมาณตน forms first, always near self-control; a drink recast stands where only drink is meant. 1 ทิโมธี 3:2, กาลาเทีย 5:23, 2 ทิโมธี 3:3, PP 101.3, PP 361.3, PP 378.2, PP 561.2, SJ 130.2 |
 | wine (at Cana and at the Lord's Supper; new wine in the cluster) | น้ำองุ่น | [CHECK] EGW's pure juice of the grape; น้ำองุ่นสด stands; a quotation keeps its version. อิสยาห์ 65:8, 1 โครินธ์ 10:16, DA 149.3, SJ 53.4, SJ 98.4 |
 | wine (intoxicating: drunkenness, warnings, revelry, Babylon's wine) | เหล้าองุ่น / เหล้า / สุรา | [CHECK] Where intoxication is in view; เมา recasts stand; น้ำองุ่น only inside a quotation. สุภาษิต 20:1, PP 361.3, PP 455.2, PP 565.1, SJ 53.3 |
 | wine (unmarked: harvest, offerings, provisions, hospitality) | น้ำองุ่น / เหล้าองุ่น | Both stand; TKJV writes น้ำองุ่น; prefer it beside temperance teaching; quotations keep their version. ลูกา 10:34, PP 136.1, PP 526.2, PP 708.5, SJ 65.4 |
@@ -549,6 +550,16 @@
 | false witness, false witnesses | พยานเท็จ / คนที่ให้การเท็จ | THSV and TNCV มัทธิว 26:60 |
 | tribute (to Caesar) | ส่วย / ภาษี | THSV ส่วย, TNCV ภาษี; a quotation keeps its version. มัทธิว 22:17 |
 | judgment seat, throne of judgment | บัลลังก์พิพากษา | THSV ยอห์น 19:13; TNCV มัทธิว 27:19 |
+| scourge, scourging (the flogging of Christ, Pilate's "chastise Him"; of apostles and martyrs) | โบยตี / เฆี่ยนตี / เฆี่ยน / โบย | [CHECK] โบยตี as THSV at the act; เฆี่ยน forms stand; whip แส้, plague ภัยพิบัติ. มัทธิว 27:26, ยอห์น 19:1, ลูกา 23:16, MB 9.2, PP 475.3, SJ 135.3, SJ 137.9 |
+| crown of thorns, crowned with thorns (the crown the soldiers plaited and put on Christ) | มงกุฎหนาม / มงกุฎทำด้วยหนาม / มงกุฎที่ทำด้วยหนาม / มงกุฎที่สานด้วยหนาม | [CHECK] The sentence picks the form; quotations keep their version. มัทธิว 27:29, ยอห์น 19:2, ยอห์น 19:5, SJ 135.4, SJ 135.5, SJ 136.3 |
+| purple robe, scarlet robe, robe of mockery, gorgeous robe (the robes put on Christ in mockery by Herod and by Pilate's soldiers) | เสื้อคลุม / เสื้อสีม่วง | [CHECK] Never ฉลองพระองค์, THSV's word for His own garments; ทรงสวม stands; quotations keep their version. มัทธิว 27:28, มัทธิว 27:31, มาระโก 15:17, ยอห์น 19:5, ลูกา 23:11, SJ 131.2, SJ 135.4, SJ 136.3 |
+| reed (the reed put in Christ's hand; the bruised reed; a reed shaken by the wind) | ไม้อ้อ / ต้นอ้อ | [CHECK] Either form; ไม้อ้อ for the stalk in Christ's hand; measuring reed ไม้วัด, as THSV. มัทธิว 27:29, มัทธิว 27:30, มัทธิว 12:20, มัทธิว 11:7, PP 222.3, SJ 135.5 |
+| prisoner (one held for trial: Christ before the priests, Herod and Pilate) | ผู้ต้องหา / นักโทษ / จำเลย | [CHECK] ผู้ต้องหา: charged, unconvicted; the versions write นักโทษ for Paul; a name or pronoun stands. กิจการ 23:18, กิจการ 25:27, SJ 129.1, SJ 131.3, SJ 134.1 |
+| prisoner, prisoners (convict or inmate: Barabbas, the prisoner released at the feast, Joseph's fellow prisoners) | นักโทษ | [CHECK] All ten versions at มัทธิว 27:15–16; recasts with คุก and quotations stand. มัทธิว 27:15, มัทธิว 27:16, มาระโก 15:6, PP 218.3, SJ 134.5, SJ 136.4 |
+| prisoner, prisoners (taken in war; captive of Satan) | เชลย / เชลยศึก | The versions' word for war captives; นักโทษ reads as a jailed convict. กันดารวิถี 21:1, PP 135.1, PP 157.2, PP 478.3, PP 692.4 |
+| court (Pilate's: the open court where the crowd watched His trial) | ศาล / ลานกองบัญชาการ | Never bare ลาน; this court lies outside the hall the Jews would not enter. มาระโก 15:16, ยอห์น 19:13, SJ 136.2 |
+| impostor, impostors, imposter (one denounced as a fraud: Christ by His enemies, Moses and Aaron by Pharaoh) | คนหลอกลวง / ผู้หลอกลวง / คนลวงโลก / แอบอ้าง | [CHECK] A fraud claiming what he is not; not Satan's title; จอมหลอกลวง stands when found. 2 โครินธ์ 6:8, มัทธิว 27:63, PP 55.1, PP 263.2, SJ 131.1 |
+| destruction of Jerusalem (by the Romans, AD 70) | การทำลายกรุงเยรูซาเล็ม / กรุงเยรูซาเล็มถูกทำลาย | The event as a noun; a clause where a verb reads better. PP 166.4, SJ 138.5 |
 
 ## 2. Proper nouns
 
@@ -729,6 +740,8 @@
 | Jericho | เยรีโค / เมืองเยรีโค | [CHECK] THSV's spelling, ลูกา 10:30. PP 369.1, SJ 63.6 |
 | Angel of Death (Josef Mengele's nickname) | เทวทูตแห่งความตาย | A historical nickname, not the biblical angel; the destroying angel keeps ทูตมรณะ. |
 | Caesar (the Roman emperor) | ซีซาร์ / จักรพรรดิซีซาร์ | THSV's spelling; จักรพรรดิ may precede. มัทธิว 22:21, ลูกา 23:2 |
+| Barabbas | บารับบัส | [CHECK] THSV's spelling, as every version but TH1940. มัทธิว 27:16, ยอห์น 18:40, SJ 134.5 |
+| Beelzebub, the prince of the devils | เบเอลเซบูล / เบเอลเซบูลผู้เป็นนายผี | [CHECK] THSV's spelling and title; TNCV writes เบเอลเซบุบ. มัทธิว 12:24, SJ 130.1 |
 
 ## 3. Spelling
 
