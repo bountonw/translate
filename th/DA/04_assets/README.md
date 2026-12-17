@@ -1,6 +1,6 @@
 # DA — how to run the project
 
-The new Thai translation of *The Desire of Ages*, ผู้พึงปรารถนาแห่งปวงชน ฉบับแปลใหม่. The procedure is the command /th-DA, and the book rules are th/DA/04_assets/book-rules.md; this page lists what you type.
+The new Thai translation of *The Desire of Ages*, ผู้พึงปรารถนาแห่งปวงชน ฉบับแปลใหม่. The procedure and the book rules are in the command /th-DA; this page lists what you type.
 
 Start Claude Code in the checkout that holds the DA branch, then type `/th-DA` followed by one of the commands below. Every report comes back in the usual shape, with numbered items and the summary at the bottom.
 

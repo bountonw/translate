@@ -14,7 +14,8 @@ printed. Chapter 0 is the preface.
 
 DA conventions the sweep knows: a Typst block comment holding only a citation,
 as /*ยอห์น 3:16*/, is the hidden citation of DA 3.D and prints as NOTE
-hidden-citation, not as a typst-comment finding; a "=== " line between the
+hidden-citation, not as a typst-comment finding, and a space before it is the
+finding hidden-comment-space (DA 3.D.1); a "=== " line between the
 anchor comment and the prose is a subtitle; an editor's choice, ((A/B)) or
 ((original:A/B)), prints as NOTE editor-choice; a question or exclamation mark
 outside direct speech prints as NOTE mark-narration for the editor (DA 3.G);
@@ -100,9 +101,10 @@ CHECKS = {
     "thai-digit": "a Thai digit U+0E50–U+0E59; Western digits only",
     "lao-digit": "a Lao digit U+0ED0–U+0ED9",
     "invisible": "a zero-width, joiner, BOM, soft-hyphen or no-break character",
-    "double-space": "two or more spaces inside a paragraph",
-    "quote-balance": "double quotation marks that do not pair within the paragraph",
-    "single-quote-balance": "single quotation marks that do not pair within the paragraph",
+    "double-space": "two or more spaces inside a paragraph, counted as the print shows them, with hidden comments removed",
+    "hidden-comment-space": "a space before a hidden comment /* */ (DA 3.D.1); the print then carries two spaces",
+    "quote-balance": "double quotation marks that do not pair within the paragraph, unless one is left open and the next paragraph opens with “",
+    "single-quote-balance": "single quotation marks that do not pair within the paragraph, unless one is left open and the next paragraph opens with ‘",
     "space-before-close": "a space before a closing quotation mark, parenthesis or bracket",
     "anchor-tag": "the #EGW tag's anchor differs from the paragraph's comment anchor, or is missing or doubled",
     "anchor-order": "an anchor comment that does not ascend from the previous one",
@@ -131,7 +133,12 @@ def strip_markup(body):
     return body
 
 
-def check_para(p, out, note):
+def opening(p):
+    """The first two characters of a paragraph's text: the marks it opens with."""
+    return mask_markers(p.text).lstrip()[:2]
+
+
+def check_para(p, out, note, next_opening=""):
     raw = p.text
     body = mask_markers(raw)
 
@@ -148,8 +155,13 @@ def check_para(p, out, note):
     for ch, name in INVISIBLE.items():
         for i in [i for i, c in enumerate(body) if c == ch]:
             out(p, "invisible", f"{name} at: {context(body, i)}")
-    for m in DOUBLE_SPACE.finditer(body):
-        out(p, "double-space", context(body, m.start()))
+    # Spacing is checked as the print shows it: a hidden comment prints as nothing (DA 3.D.1).
+    printed = HIDDEN_CITE.sub("", body)
+    for m in DOUBLE_SPACE.finditer(printed):
+        out(p, "double-space", context(printed, m.start()))
+    for m in HIDDEN_CITE.finditer(body):
+        if m.start() > 0 and body[m.start() - 1].isspace():
+            out(p, "hidden-comment-space", context(body, m.start()))
     for m in SPACE_BEFORE_CLOSE.finditer(body):
         out(p, "space-before-close", context(body, m.start()))
 
@@ -161,11 +173,14 @@ def check_para(p, out, note):
     for m in BARE_CITATION.finditer(bare):
         out(p, "citation-bare", context(bare, m.start()))
 
+    # A quotation spanning paragraphs opens at each paragraph and closes only where
+    # it ends (thai-profile.txt 3.C): one unclosed mark passes when the next
+    # paragraph opens with that mark.
     opens, closes = body.count("“"), body.count("”")
-    if opens != closes:
+    if opens != closes and not (opens == closes + 1 and "“" in next_opening):
         out(p, "quote-balance", f"{opens} opening and {closes} closing double quotation marks")
     sopen, sclose = body.count("‘"), body.count("’")
-    if sopen != sclose:
+    if sopen != sclose and not (sopen == sclose + 1 and "‘" in next_opening):
         out(p, "single-quote-balance", f"{sopen} opening and {sclose} closing single quotation marks")
 
     # A Thai combining mark (vowel above or below, tone mark) must follow a base letter.
@@ -298,11 +313,11 @@ def main():
         findings.append(f"header basedon-format: {f}")
 
     prev = None
-    for p in paras:
+    for i, p in enumerate(paras):
         if not in_range(p.anchor, first, last):
             prev = p.anchor
             continue
-        check_para(p, out, note)
+        check_para(p, out, note, opening(paras[i + 1]) if i + 1 < len(paras) else "")
         if prev and anchor_key(p.anchor) <= anchor_key(prev):
             out(p, "anchor-order", f"follows {{DA {prev}}}")
         prev = p.anchor
