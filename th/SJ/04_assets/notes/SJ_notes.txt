@@ -39,6 +39,7 @@
 {SJ 127.3} | the censure of the Roman government | อำนาจการปกครองของโรม | The translator's own wording, given when asked whether โรม or โรมัน stands here; do not raise it again.
 {SJ 134.5} | He was a degraded ruffian and a murderer. | ซึ่งเป็นอันธพาลและฆาตกร | The translator kept it: อันธพาล already names a vile man, and no fact changes.
 {SJ 138.9} | hide us from the face of Him | จงซ่อนเราไว้ให้พ้นจาก | The translator kept it without the space THSV prints after จงซ่อนเราไว้; the reading does not change.
+{SJ 139.4} | compelled to carry the cross to Calvary | แบกกางเขนแทนพระเยซูไปยังคาลวารี | The translator kept the bare name: the cross stands in the same clause, so the reader knows the place.
 {SJ 145.2} | when they awake to realize the burden of their guilt | เมื่อเขาตระหนักว่า | The translator kept the sentence without a word of waking after rereading it: the Thai gives the better nuance, and จะต้องพินาศ already shows that the waking comes after death, at the end.
 {SJ 149.4} | Joseph went boldly to Pilate | ตรงเข้าไปหาปีลาต | The boldness faces Joseph's own council, as SJ 150.2 tells; a courage word here would make Pilate the one braved.
 {SJ 150.3} | these rich and honored men | มหาเศรษฐี | The translator kept it: both men stood among the richest in Jerusalem.
