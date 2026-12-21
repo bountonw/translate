@@ -44,6 +44,8 @@
 | Sermon on the Mount | คำเทศนาบนภูเขา | MB's title and SJ agree. MB vii.1, SJ 60.2 |
 | great white throne | พระที่นั่งใหญ่สีขาว | MB 90.2 |
 | resurrection | การฟื้นจากความตาย / การเป็นขึ้นมาจากความตาย | The doctrine; royal ฟื้นพระชนม์ / คืนพระชนม์ for Christ's own rising. PP 478.4, MB 129.2, SC 106.2 |
+| take up His life again, take it again (Christ's life: John 10:17–18) | รับชีวิตนั้นคืนมาอีก / รับคืนมาอีก | [CHECK] THSV's words; ทรง and ของพระองค์ may join them in narration. ยอห์น 10:17, ยอห์น 10:18 |
+| first day of the week (Sunday) | วันต้นสัปดาห์ / วันอาทิตย์ / วันแรกของสัปดาห์ | TNCV, TKJV, TH1971 วันต้นสัปดาห์; THSV mostly วันอาทิตย์; quotations keep their version. มัทธิว 28:1, มาระโก 16:2, 1 โครินธ์ 16:2 |
 | assurance (felt certainty) | ความมั่นใจ | SC 53.2, PP 466.3 |
 | assurance (pledge given) | พระสัญญา / คำมั่นสัญญา / การรับรอง / หลักประกัน | A word given: พระสัญญา or คำมั่นสัญญา; a fact that makes sure: หลักประกัน. SC 93.3, MB 130.2, PP 449.1, PP 484.4, DA 24.3 |
 | benediction | คำอวยพร / พระพร | Spoken blessing, then the blessing itself. PP 471.1, MB 1.1 |
@@ -93,6 +95,7 @@
 | justify, justification, Justifier (God's act) | ให้เป็นคนชอบธรรม / ให้เป็นผู้ชอบธรรม / นับเป็นผู้ชอบธรรม / ชำระให้ชอบธรรม / ชำระให้เป็นคนชอบธรรม | [CHECK] God declaring the believer righteous, the versions' verb shapes; แก้ตัว is the excuse sense only. โรม 3:26, SC 14.1, MB 27.2, PP 373.1 |
 | cross | ไม้กางเขน / กางเขน | [CHECK] MB 10.1, SC 13.1 |
 | angel, angels (of God) | ทูตสวรรค์ / ทูตของพระเจ้า / ทูตแห่งพันธสัญญา / ทูตขององค์พระผู้เป็นเจ้า / เทวทูต | [CHECK] ทูตสวรรค์ unmodified; modifier replaces สวรรค์. ทวยเทพ and เทวเทพ stand where exalted, literary or avoiding repetition; never เทวดา. เทวทูต, the older Bibles' word, stands where the passage plainly means God's angels; the dictionary gives only its Buddhist sense. MB 85.3, MB 106.2, PP 145.3 |
+| heavenly messenger, heavenly messengers, messenger of heaven, messengers of heaven | ทูตสวรรค์ / ทูตแห่งฟ้าสวรรค์ / ทูตจากสวรรค์ | Falls under the angel row; THSV ทูตแห่งฟ้าสวรรค์, มัทธิว 24:36; Christ the Messenger takes พระองค์ or His name. PP 52.2, PP 139.3, PP 196.3 |
 | evil angels, angels of Satan | ทูตของซาตาน / ทูตของมาร / ทูตแห่งความชั่ว / ทูตบริวารของมัน | [CHECK] Never ทูตสวรรค์ for Satan's angels. PP 64.3, MB 29.2 |
 | Advocate | ผู้ทูลแก้ต่าง / ผู้ช่วยทูลขอพระบิดา | [CHECK] TNCV and THSV at 1 ยอห์น 2:1. SC 14.3 |
 | Son of man | บุตรมนุษย์ | [CHECK] MB 40.2, SC 14.3 |
@@ -165,6 +168,7 @@
 | throne of David | บัลลังก์ของดาวิด / พระที่นั่งของดาวิด / บัลลังก์ของกษัตริย์ดาวิด | THSV and TNCV ลูกา 1:32; THSV อิสยาห์ 9:7. SJ 83.6 |
 | enemy, the; adversary, the; foe, the (Satan's titles) | ศัตรู / มารร้าย / พญามาร / ซาตาน | [CHECK] ศัตรู first, epithet may follow; มัน may replace the title; ปรปักษ์ glosses the name only. MB 115.1, PP 65.4, PP 39.2 |
 | evil one, the; wicked one, the (Satan) | มารร้าย / พญามาร / ซาตาน / มารซาตาน | [CHECK] มารร้าย is THSV, TH1971 and TNCV at 1 ยอห์น 5:19; พญามาร is TKJV's. MB 68.3, PP 331.2, SC 64.1, SC 94.2 |
+| devil, the (Satan) | มาร / พญามาร / มารร้าย / ซาตาน | [CHECK] THSV's มาร; พญามาร as TKJV; never ผี or ปีศาจ; a devil takes the devils row. ยอห์น 8:44, ฮีบรู 2:14, MB 57.3, PP 77.1 |
 | deceiver, the; great deceiver, the (Satan) | ผู้หลอกลวง / จอมหลอกลวง / จอมล่อลวง / ซาตาน | [CHECK] จอม carries "great"; the versions write ผู้ล่อลวง at วิวรณ์ 12:9. PP 42.3, PP 53.5, PP 264.2 |
 | impenitent, the; impenitence | ไม่สำนึกผิด / ไม่กลับใจ / ไม่ยอมกลับใจ | [CHECK] Always a negated verb; คนใจแข็ง stands where the sentence is about hardness. SC 32.1, PP 140.1, PP 99.3, MB 105.2 |
 | procrastination, delay (in coming to Christ) | ผัดวันประกันพรุ่ง / ผัดผ่อน / ชักช้า / รีรอ | Putting off surrender; ordinary delay in a narrative is free. SC 32.2, PP 517.2 |
@@ -448,11 +452,16 @@
 | Captain of the Lord's host, captain of the host of the LORD (Joshua 5:14) | จอมทัพ / จอมพลโยธา | [CHECK] Possessor varies, as ของพระเจ้า; จอมพลโยธา inside TKJV and TH1971 quotations. โยชูวา 5:14, PP 435.1, PP 487.3, PP 493.1, PP 761.5 |
 | form of a servant, took the form of a servant (Philippians 2:7) | สภาพทาส / สภาพเป็นผู้รับใช้ / สภาพอย่างผู้รับใช้ | [CHECK] THSV, TNCV, TH1971 สภาพทาส; NTV, TKJV the ผู้รับใช้ forms; quotations follow their version. ฟีลิปปี 2:7, MB 14.2, SJ 15.3 |
 | courts of heaven, heavenly courts, courts above, celestial courts | สวรรค์ / สรวงสวรรค์ / ท้องพระโรงแห่งสวรรค์ | The published books write heaven itself; ท้องพระโรง only where the throne is in view. PP 63.1, PP 65.3, PP 594.3, SC 104.1, SJ 15.1 |
-| priests and rulers, Jewish rulers (the Jewish leaders of Christ's day) | ผู้นำ / ผู้ปกครอง | [CHECK] ผู้ปกครอง only with ปุโรหิต, ชาวยิว or another qualifier beside it. ลูกา 23:13, ลูกา 24:20, MB 2.1, SJ 15.7, SJ 19.8 |
+| priests and rulers, Jewish rulers (the Jewish leaders of Christ's day) | ผู้นำ / ผู้ปกครอง / ขุนนาง | [CHECK] THSV ผู้นำ; TKJV ขุนนาง; bare ผู้ปกครอง reads as parent, so add ชาวยิว or บ้านเมือง. ลูกา 23:13, ลูกา 24:20, กิจการ 13:27, MB 2.1, SJ 15.7, SJ 19.8 |
+| ruler of the Jews (one member of the council: Nicodemus, John 3:1; Joseph and Nicodemus as "these rulers") | ขุนนาง / สมาชิกสภา / ผู้นำ | [CHECK] THSV's ขุนนาง at ยอห์น 3:1; bare ผู้ปกครอง reads as parent or guardian. ยอห์น 3:1, ลูกา 18:18, มาระโก 15:43, ลูกา 23:50, SJ 150.1, SJ 150.2 |
+| rich man, rich men | (free choice) | เศรษฐี, คนมั่งมี, คนร่ำรวย; มหาเศรษฐี for the richest; never marked. มัทธิว 27:57, PP 50.1, PP 536.2 |
 | elders (Israel's elders, a town's or a people's; the Jewish elders beside the priests in Christ's day; church elders outside) | ผู้ใหญ่ / ผู้อาวุโส / ผู้นำ | [CHECK] THSV ผู้ใหญ่; ผู้อาวุโส where ผู้ใหญ่ could mean adults; ผู้นำชาวยิว may merge a pair; ผู้ปกครอง may stand. ลูกา 22:52, มัทธิว 27:12, PP 381.3, PP 476.2, PP 607.4, SJ 107.6, SJ 127.2 |
 | elders (the church office: Acts 14:23, 20:17; 1 Timothy 5:17; Titus 1:5; James 5:14) | ผู้ปกครอง / ผู้ปกครองคริสตจักร / ผู้อาวุโส | [CHECK] Seven versions write ผู้ปกครอง; THSV writes ผู้อาวุโส at 1 เปโตร 5:1. กิจการ 14:23, กิจการ 20:17, ยากอบ 5:14 |
 | chief priests (the leading priests of Christ's day and of Ezra's; the singular chief priest of Kings and Chronicles is the high priest) | หัวหน้าปุโรหิต | [CHECK] พวก or บรรดา marks the plural; the singular takes มหาปุโรหิต; quotations follow their version. มัทธิว 27:12, ลูกา 22:52, ยอห์น 19:21, กิจการ 26:10, 2 พงศ์กษัตริย์ 25:18, SC 41.1 |
 | captains of the temple (the officers of the temple guard, under one head: Luke 22:4, 22:52) | นายทหารรักษาพระวิหาร / หัวหน้ากองยามพระวิหาร | [CHECK] THSV and TH1971 at both verses; second form TNCV's; quotations follow their version. ลูกา 22:4, ลูกา 22:52, SJ 110.4 |
+| band of soldiers (a body of troops: the guard Pilate gave the priests; the cohort at the arrest, John 18:3, 18:12; Esau's men) | กองทหาร / กองกำลังทหาร / พวกทหาร | A body of soldiers; an irregular band, as David's or Gideon's, takes กองกำลัง. ยอห์น 18:3, มัทธิว 27:27, PP 198.3, PP 554.1, PP 692.1, SJ 151.9 |
+| officers (military: Roman officers, the officers of the tomb guard, officers of an army) | นายทหาร / หัวหน้ากองทหาร / เจ้าหน้าที่ทหาร | [CHECK] ทหาร must stand in the form; bare เจ้าหน้าที่ reads as civil officials. ยอห์น 18:12, กันดารวิถี 31:14, MB 59.3, PP 718.2, PP 742.5, PP 747.1, SJ 155.2 |
+| officers (servants and police of the chief priests and the council: John 7:32, 7:45, 18:3, 18:12, 18:22, 19:6; Acts 5:26) | เจ้าหน้าที่ / ยามพระวิหาร | [CHECK] THSV's word at every verse; bare นายทหาร would make them Roman; quotations follow their version. ยอห์น 7:32, ยอห์น 18:3, ยอห์น 18:12, ยอห์น 19:6, กิจการ 5:26 |
 | captain of the temple (the one head of the temple guard: Acts 4:1, 5:24, 5:26) | หัวหน้ารักษาพระวิหาร / หัวหน้ายามพระวิหาร | [CHECK] THSV first, TNCV second; หัวหน้า marks the one head; quotations follow their version. กิจการ 4:1, กิจการ 5:24, กิจการ 5:26 |
 | governor, Roman governor (Pilate's office; Felix, Festus, Quirinius; Joseph's office and the governor of the feast outside) | เจ้าเมือง / ผู้ว่าราชการ | [CHECK] เจ้าเมือง for Pilate; ผู้ว่าราชการ for Felix and Festus, as THSV; quotations follow their version. มัทธิว 27:2, มัทธิว 27:11, กิจการ 23:24, SJ 115.2, SJ 123.1, SJ 133.4 |
 | angel of death, destroying angel, destroyer (God's angel who strikes, as at the Passover) | ทูตมรณะ / ผู้สังหาร / ผู้ทำลาย | [CHECK] ทูตมรณะ, THSV ฮีบรู 11:28; destroyer ผู้สังหาร or ผู้ทำลาย; องค์เพชฌฆาต stands; never มัจจุราช. อพยพ 12:23, วิวรณ์ 6:8, SJ 18.3, PP 292.3, PP 748.4 |
@@ -558,6 +567,14 @@
 | prisoner, prisoners (convict or inmate: Barabbas, the prisoner released at the feast, Joseph's fellow prisoners) | นักโทษ | [CHECK] All ten versions at มัทธิว 27:15–16; recasts with คุก and quotations stand. มัทธิว 27:15, มัทธิว 27:16, มาระโก 15:6, PP 218.3, SJ 134.5, SJ 136.4 |
 | prisoner, prisoners (taken in war; captive of Satan) | เชลย / เชลยศึก | The versions' word for war captives; นักโทษ reads as a jailed convict. กันดารวิถี 21:1, PP 135.1, PP 157.2, PP 478.3, PP 692.4 |
 | court (Pilate's: the open court where the crowd watched His trial) | ศาล / ลานกองบัญชาการ | Never bare ลาน; this court lies outside the hall the Jews would not enter. มาระโก 15:16, ยอห์น 19:13, SJ 136.2 |
+| tomb, sepulcher (a rock-cut burial chamber: Christ's, Lazarus's) | อุโมงค์ฝังศพ / อุโมงค์ | [CHECK] อุโมงค์ alone after first mention; อุโมงค์ฝังพระศพ stands, never proposed; หลุมฝังศพ is a dug grave. ยอห์น 19:41, ยอห์น 20:1, มัทธิว 27:66, MB 129.2, PP 169.3 |
+| grave (a burial place; death's hold, as in death and the grave) | หลุมฝังศพ / แดนคนตาย | หลุมฝังศพ in prose; แดนคนตาย where a verse is echoed; a rock tomb takes อุโมงค์ฝังศพ. PP 85.6, PP 148.1, โฮเชยา 13:14, สดุดี 49:15 |
+| linen (cloth, sheet, garments) | ผ้าป่าน | [CHECK] THSV, TKJV, TH1971; ผ้าลินิน, from TNCV, TCV and THA-ERV, only inside their quotations. ยอห์น 19:40, มาระโก 15:46, PP 221.2 |
+| body (Christ's, after death) | พระศพ | The Bible's royal word; never bare ศพ; พระกาย is the living body. มัทธิว 27:58, ยอห์น 19:38, ลูกา 24:3, PP 475.3 |
+| embalm, embalming (preserving a body: Egypt's, as Jacob's and Joseph's; the Jewish wrapping with spices) | อาบยารักษาศพ / รักษาศพ | อาบยารักษาศพ for Egypt's embalming; รักษาศพ for the Jewish wrapping with spices. ปฐมกาล 50:2, ปฐมกาล 50:26, PP 240.2 |
+| myrrh | มดยอบ | Every Thai version at ยอห์น 19:39. ยอห์น 19:39, มัทธิว 2:11 |
+| aloes (the fragrant wood of John 19:39) | กฤษณา | [CHECK] 8 of 10 Thai versions; never ว่าน, a bulb herb. ยอห์น 19:39 |
+| spices, sweet spices (for burial and anointing) | เครื่องหอม | [CHECK] All 10 Thai versions at ยอห์น 19:40; เครื่องเทศ is cooking spice. ยอห์น 19:40, ลูกา 23:56 |
 | impostor, impostors, imposter (one denounced as a fraud: Christ by His enemies, Moses and Aaron by Pharaoh) | คนหลอกลวง / ผู้หลอกลวง / คนลวงโลก / แอบอ้าง | [CHECK] A fraud claiming what he is not; not Satan's title; จอมหลอกลวง stands when found. 2 โครินธ์ 6:8, มัทธิว 27:63, PP 55.1, PP 263.2, SJ 131.1 |
 | destruction of Jerusalem (by the Romans, AD 70) | การทำลายกรุงเยรูซาเล็ม / กรุงเยรูซาเล็มถูกทำลาย | The event as a noun; a clause where a verb reads better. PP 166.4, SJ 138.5 |
 
@@ -607,6 +624,8 @@
 | Rachel | ราเชล | [CHECK] THSV's spelling. PP 188.2 |
 | Leah | เลอาห์ | [CHECK] THSV's spelling. PP 188.3 |
 | Joseph (son of Jacob; husband of Mary) | โยเซฟ | [CHECK] THSV's spelling for both men. MB 41.2, PP 206.3, ลูกา 2:4, SJ 13.1 |
+| Joseph of Arimathaea | โยเซฟชาวอาริมาเธีย / โยเซฟจากอาริมาเธีย | Every Thai version spells อาริมาเธีย; THSV writes จาก, most others ชาว. มาระโก 15:43, ยอห์น 19:38, SJ 149.3 |
+| Nicodemus | นิโคเดมัส | Every Thai version's spelling. ยอห์น 3:1, ยอห์น 19:39, SJ 149.3 |
 | Potiphar | โปทิฟาร์ | [CHECK] THSV's spelling. PP 214.2 |
 | Pharaoh | ฟาโรห์ | [CHECK] title of Egypt's kings; พระราชา stands for the man; THSV's spelling. MB 62.3, PP 130.2 |
 | Adam | อาดัม | [CHECK] THSV's spelling. MB 27.1, PP 44.3 |
