@@ -97,7 +97,7 @@
 | angel, angels (of God) | ทูตสวรรค์ / ทูตของพระเจ้า / ทูตแห่งพันธสัญญา / ทูตขององค์พระผู้เป็นเจ้า / เทวทูต | [CHECK] ทูตสวรรค์ unmodified; modifier replaces สวรรค์. ทวยเทพ and เทวเทพ stand where exalted, literary or avoiding repetition; never เทวดา. เทวทูต, the older Bibles' word, stands where the passage plainly means God's angels; the dictionary gives only its Buddhist sense. MB 85.3, MB 106.2, PP 145.3 |
 | heavenly messenger, heavenly messengers, messenger of heaven, messengers of heaven | ทูตสวรรค์ / ทูตแห่งฟ้าสวรรค์ / ทูตจากสวรรค์ | Falls under the angel row; THSV ทูตแห่งฟ้าสวรรค์, มัทธิว 24:36; Christ the Messenger takes พระองค์ or His name. PP 52.2, PP 139.3, PP 196.3 |
 | evil angels, angels of Satan | ทูตของซาตาน / ทูตของมาร / ทูตแห่งความชั่ว / ทูตบริวารของมัน | [CHECK] Never ทูตสวรรค์ for Satan's angels. PP 64.3, MB 29.2 |
-| Advocate | ผู้ทูลแก้ต่าง / ผู้ช่วยทูลขอพระบิดา | [CHECK] TNCV and THSV at 1 ยอห์น 2:1. SC 14.3 |
+| Advocate (Christ before the Father) | ผู้ทูลแก้ต่าง / ผู้แก้ต่าง / ผู้ช่วยทูลขอ | [CHECK] Pleads our case; whoever accepts Him is not left to bear his sins; never ทนาย. 1 ยอห์น 2:1, MB 104.3, SC 14.3 |
 | Son of man | บุตรมนุษย์ | [CHECK] MB 40.2, SC 14.3 |
 | holiness | ความบริสุทธิ์ / ชีวิตที่บริสุทธิ์ | [CHECK] The pair "purity and holiness" may take ความสะอาดบริสุทธิ์. MB 10.2, SC 14.3, SC 97.2 |
 | apostle | อัครทูต | [CHECK] อัครสาวก is the older Bible's word and is not used from now on. MB 137.1 |
@@ -127,6 +127,7 @@
 | retribution (God's just repayment of sin) | การลงโทษ / ลงโทษ / รับโทษ / โทษทัณฑ์ / ลงโทษสนอง / การพิพากษาลงโทษ / พระพิโรธ / ตอบแทน | [CHECK] Never กรรม or ผลกรรม, which read as karma; การแก้แค้น stands quoted, human, denied; never proposed. PP 461.1, PP 628.1, SC 21.4, โรม 12:19 |
 | vengeance (God's) | พระพิโรธ / การลงโทษ / พระอาชญา / ลงพระอาชญา | [CHECK] God's vengeance in prose, the versions' words at โรม 12:19; การแก้แค้น only inside its quotation. PP 87.1, PP 157.4, โรม 12:19 |
 | vengeance, revenge (human) | การแก้แค้น / แก้แค้น | [CHECK] Man's revenge; never for God outside a quotation. PP 47.3, PP 628.1 |
+| wrath (God's or Christ's: the wrath of God, of the Lamb, the day of His wrath, the wrath to come) | พระพิโรธ / ความพิโรธ / ความกริ้ว / กริ้ว / พระอาชญา | [CHECK] Prose: พระพิโรธ, God's wrath พระพิโรธของพระเจ้า; ความพิโรธ in THSV, TKJV and TH1971 quotations; ลงโทษ recasts stand. โรม 1:18, ยอห์น 3:36, ลูกา 21:23, วิวรณ์ 6:16, MB 121.1, PP 97.2, PP 97.3, PP 101.1, PP 138.4, PP 157.1, PP 159.2 |
 | repentance, repent | การกลับใจ / กลับใจ / กลับใจใหม่ | [CHECK] The versions' word, กิจการ 2:38 กลับใจใหม่; กลับตัวกลับใจ and กลับเนื้อกลับตัว stand, never proposed. MB 87.3, PP 78.1, SC 23.2 |
 | defilement, defile, pollution (of sin) | มลทิน / มลทินบาป / รอยมลทิน / แปดเปื้อน / เปรอะเปื้อน | [CHECK] Sin's soiling of the soul; Levitical uncleanness follows its version. MB 2.1, PP 303.5, MB 59.2, SC 24.3 |
 | impurity, impure | ไม่บริสุทธิ์ / มลทิน | [CHECK] MB 60.1, PP 308.7, SC 29.1 |
@@ -404,6 +405,10 @@
 | universe | จักรวาล | [CHECK] The titles have the Ruler of the universe and King of the universe rows. MB 107.2, PP 34.1, SC 38.2, DA 19.2, DA 22.1 |
 | worlds, other worlds (the inhabited worlds) | โลกอื่น / โลกต่างๆ / โลกทั้งหลาย | [CHECK] Other created worlds; "our world" โลกนี้ or โลกของเรา; space ห้วงอวกาศ. MB 104.2, PP 42.3, PP 574.2, DA 20.1, DA 26.3 |
 | created beings, created intelligences | บรรดาผู้ที่พระเจ้าทรงสร้าง / ชีวิตทั้งหลายที่พระองค์ทรงสร้าง | [CHECK] All God made with life; เหล่าชีวิตที่ทรงปัญญา for intelligences. PP 35.1, PP 36.2, PP 70.1, DA 20.2, DA 21.2 |
+| creation (the act or event: at creation, the work of creation, the days of creation) | การทรงสร้าง / สร้างโลก | [CHECK] The event or work; a recast on the verb ทรงสร้าง stands. มาระโก 10:6, 2 เปโตร 3:4, MB 48.2, MB 63.2, PP 47.2, PP 48.1 |
+| creation (the whole created order: all God made, heaven and earth, the universe) | สรรพสิ่ง / สิ่งทรงสร้าง / สิ่งที่ทรงสร้าง / สิ่งที่พระเจ้าทรงสร้าง / จักรวาล | [CHECK] ที่ทรงสร้าง may follow สรรพสิ่ง; จักรวาล where space is meant; ธรรมชาติ narrows it. โรม 8:22, ฮีบรู 4:13, PP 47.1, PP 50.3, PP 52.3, PP 69.3 |
+| creation (nature: the visible world at work, the works of creation) | ธรรมชาติ | [CHECK] Where creation means nature; ที่ทรงสร้าง may follow, since ธรรมชาติ alone names no Maker. PP 84.1, PP 504.2, PP 509.2 |
+| sons of Adam, children of Adam, family of Adam (the human race as Adam's offspring) | ลูกหลานของอาดัม / ลูกหลานอาดัม / เชื้อสายของอาดัม / สืบเชื้อสายจากอาดัม | [CHECK] Default ลูกหลานของอาดัม; a description naming Adam stands; Adam's own sons: บุตรของอาดัม; quotations keep their version. เฉลยธรรมบัญญัติ 32:8, MB 63.2, PP 60.3, PP 64.1, PP 80.3 |
 | Giver, the great Giver (God) | ผู้ประทาน | [CHECK] God as the one who gives; ผู้ให้ stands in a predicate. PP 90.3, PP 107.4, PP 538.3, DA 21.2 |
 | covering cherub, the anointed cherub that covereth (Lucifer's office) | เครูบผู้พิทักษ์ | [CHECK] THSV เอเสเคียล 28:16; PP 35.1 footnotes the word at its first site. PP 35.1, PP 39.1, PP 41.2, DA 21.3 |
 | apostasy, apostate (the revolt in heaven; Satan's) | การกบฏ / กบฏ | [CHECK] Revolt against God's rule; a falling from the faith takes ละทิ้งความเชื่อ. 2 เธสะโลนิกา 2:3, PP 78.1, PP 317.4, DA 22.2, DA 26.2 |
@@ -563,7 +568,8 @@
 | judgment seat, throne of judgment | บัลลังก์พิพากษา | THSV ยอห์น 19:13; TNCV มัทธิว 27:19 |
 | scourge, scourging (the flogging of Christ, Pilate's "chastise Him"; of apostles and martyrs) | โบยตี / เฆี่ยนตี / เฆี่ยน / โบย | [CHECK] โบยตี as THSV at the act; เฆี่ยน forms stand; whip แส้, plague ภัยพิบัติ. มัทธิว 27:26, ยอห์น 19:1, ลูกา 23:16, MB 9.2, PP 475.3, SJ 135.3, SJ 137.9 |
 | crown of thorns, crowned with thorns (the crown the soldiers plaited and put on Christ) | มงกุฎหนาม / มงกุฎทำด้วยหนาม / มงกุฎที่ทำด้วยหนาม / มงกุฎที่สานด้วยหนาม | [CHECK] The sentence picks the form; quotations keep their version. มัทธิว 27:29, ยอห์น 19:2, ยอห์น 19:5, SJ 135.4, SJ 135.5, SJ 136.3 |
-| purple robe, scarlet robe, robe of mockery, gorgeous robe (the robes put on Christ in mockery by Herod and by Pilate's soldiers) | เสื้อคลุม / เสื้อสีม่วง | [CHECK] Never ฉลองพระองค์, THSV's word for His own garments; ทรงสวม stands; quotations keep their version. มัทธิว 27:28, มัทธิว 27:31, มาระโก 15:17, ยอห์น 19:5, ลูกา 23:11, SJ 131.2, SJ 135.4, SJ 136.3 |
+| purple robe, scarlet robe, robe of mockery, gorgeous robe (the robes put on Christ in mockery by Herod and by Pilate's soldiers) | เสื้อคลุม / เสื้อสีม่วง | [CHECK] Never ฉลองพระองค์, which no version gives a mock robe; ทรงสวม stands; quotations keep their version. มัทธิว 27:28, มัทธิว 27:31, มาระโก 15:17, มาระโก 15:20, ยอห์น 19:2, ยอห์น 19:5, ลูกา 23:11 |
+| His garments, raiment, vesture, clothing (Christ's own clothes, not the mock robes) | ฉลองพระองค์ / เสื้อผ้า | Any noun that reads well stands; ฉลองพระองค์ sets His clothes apart from the mock robe. มัทธิว 27:31, มัทธิว 27:35, มาระโก 15:20, ยอห์น 19:23, มาระโก 5:30 |
 | reed (the reed put in Christ's hand; the bruised reed; a reed shaken by the wind) | ไม้อ้อ / ต้นอ้อ | [CHECK] Either form; ไม้อ้อ for the stalk in Christ's hand; measuring reed ไม้วัด, as THSV. มัทธิว 27:29, มัทธิว 27:30, มัทธิว 12:20, มัทธิว 11:7, PP 222.3, SJ 135.5 |
 | prisoner (one held for trial: Christ before the priests, Herod and Pilate) | ผู้ต้องหา / นักโทษ / จำเลย | [CHECK] ผู้ต้องหา: charged, unconvicted; the versions write นักโทษ for Paul; a name or pronoun stands. กิจการ 23:18, กิจการ 25:27, SJ 129.1, SJ 131.3, SJ 134.1 |
 | prisoner, prisoners (convict or inmate: Barabbas, the prisoner released at the feast, Joseph's fellow prisoners) | นักโทษ | [CHECK] All ten versions at มัทธิว 27:15–16; recasts with คุก and quotations stand. มัทธิว 27:15, มัทธิว 27:16, มาระโก 15:6, PP 218.3, SJ 134.5, SJ 136.4 |
@@ -573,6 +579,7 @@
 | grave (a burial place; death's hold, as in death and the grave) | หลุมฝังศพ / แดนคนตาย | หลุมฝังศพ in prose; แดนคนตาย where a verse is echoed; a rock tomb takes อุโมงค์ฝังศพ. PP 85.6, PP 148.1, โฮเชยา 13:14, สดุดี 49:15 |
 | linen (cloth, sheet, garments) | ผ้าป่าน | [CHECK] THSV, TKJV, TH1971; ผ้าลินิน, from TNCV, TCV and THA-ERV, only inside their quotations. ยอห์น 19:40, มาระโก 15:46, PP 221.2 |
 | body (Christ's, after death) | พระศพ / ร่าง | พระศพ as THSV; ร่าง as TNCV at มัทธิว 28:6 and NTV; never bare ศพ. มัทธิว 27:58, ยอห์น 19:38, ลูกา 24:3, มัทธิว 28:6, PP 475.3 |
+| head (Christ's or God's, the body; not Christ as Head of the church) | พระเศียร / ศีรษะ | พระเศียร in narration; ศีรษะ in or echoing His own words, and stands where found. มัทธิว 27:37, ยอห์น 19:30, มัทธิว 8:20, ลูกา 7:46, ดาเนียล 7:9, PP 107.1 |
 | embalm, embalming (preserving a body: Egypt's, as Jacob's and Joseph's; the Jewish wrapping with spices) | อาบยารักษาศพ / รักษาศพ | อาบยารักษาศพ for Egypt's embalming; รักษาศพ for the Jewish wrapping with spices. ปฐมกาล 50:2, ปฐมกาล 50:26, PP 240.2 |
 | myrrh | มดยอบ | Every Thai version at ยอห์น 19:39. ยอห์น 19:39, มัทธิว 2:11 |
 | aloes (the fragrant wood of John 19:39) | กฤษณา | [CHECK] 8 of 10 Thai versions; never ว่าน, a bulb herb. ยอห์น 19:39 |

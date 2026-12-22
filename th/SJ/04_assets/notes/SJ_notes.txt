@@ -40,10 +40,17 @@
 {SJ 134.5} | He was a degraded ruffian and a murderer. | ซึ่งเป็นอันธพาลและฆาตกร | The translator kept it: อันธพาล already names a vile man, and no fact changes.
 {SJ 138.9} | hide us from the face of Him | จงซ่อนเราไว้ให้พ้นจาก | The translator kept it without the space THSV prints after จงซ่อนเราไว้; the reading does not change.
 {SJ 139.4} | compelled to carry the cross to Calvary | แบกกางเขนแทนพระเยซูไปยังคาลวารี | The translator kept the bare name: the cross stands in the same clause, so the reader knows the place.
+{SJ 142.3} | the right to become the advocate for men | ในการทูลแก้ต่างแทนมนุษย์ | The translator chose the verb form of the Advocate row's ผู้ทูลแก้ต่าง; แทน makes Christ man's representative before the Father.
+{SJ 142.6} | above the head of Jesus | เหนือศีรษะของพระเยซู | The translator kept it: Thai can give Christ's head the royal or the plain word, ศีรษะ reads well here, and it varies the word for His head, which is พระเศียร at 6 other sites.
 {SJ 145.2} | when they awake to realize the burden of their guilt | เมื่อเขาตระหนักว่า | The translator kept the sentence without a word of waking after rereading it: the Thai gives the better nuance, and จะต้องพินาศ already shows that the waking comes after death, at the end.
+{SJ 146.5} | the fierce lightnings of God's wrath | ฟ้าแลบอันเดือดดาลแห่งพระพิโรธของพระเจ้า | The translator kept it: the lightning stands for God's wrath, so a word of fury on it is within the author's literary range.
+{SJ 146.10} | Creation seemed to be breaking into atoms | ธรรมชาติที่พระเจ้าทรงสร้าง | The translator kept it: ธรรมชาติ fits the physical scene and echoes "Nature itself" at SJ 145.4; ที่พระเจ้าทรงสร้าง keeps the Maker.
+{SJ 147.4} | the sons of Adam | มนุษย์ทั้งหลายผู้สืบเชื้อสายจากอาดัม | The translator kept it: no message is lost, and the wording is clear to a reader who is not a Christian.
 {SJ 149.4} | Joseph went boldly to Pilate | ตรงเข้าไปหาปีลาต | The boldness faces Joseph's own council, as SJ 150.2 tells; a courage word here would make Pilate the one braved.
 {SJ 150.3} | these rich and honored men | มหาเศรษฐี | The translator kept it: both men stood among the richest in Jerusalem.
 {SJ 150.5} | a new tomb hewn in a rock | อุโมงค์ฝังศพเจาะใหม่ | The translator kept it: เจาะ with อุโมงค์ already says the tomb was cut into stone.
 {SJ 153.1} | the Roman seal | ตราประทับของทางการโรม | The translator kept it: ทางการ takes the country's name in Thai, as for "the Roman government" at SJ 127.3.
+{SJ 160.8} | Touch Me not | อย่าหน่วงเหนี่ยวเราไว้ | The translator kept THSV against a finding that the words miss the refusal of homage in SJ 160.9: "Your point is nonsensical."
+{SJ 166.4} | These are Christ's witnesses | นี่คือการเป็นพยานเพื่อพระคริสต์ | The translator kept it: the activity is the point, since the paragraph tells what every believer can do; the people are clear from ทุกคน in the sentence before it, so the closing sentence needs no subject.
 {SJ 176.4} | Again thousands believed | คนจำนวนมาก | "Thousands" is the author's word for a great many people, not a count.
 {SJ 184.8} | There the heavenly Shepherd leads His flock | เหมือนดังผู้เลี้ยงแกะนำฝูงแกะของตน | The simile is literature; the title written in would read as a clunky textbook.
