@@ -13,6 +13,7 @@
 {SJ 24.3} | the heavenly Friend who has given them every blessing | พระเยซูผู้เป็นพระสหายผู้ประทานพระพรทั้งสิ้น | พระสหาย beside เพื่อนๆ already marks the Friend as divine.
 {SJ 27.2} | sent soldiers to kill “all the children | ให้ออก “ไปฆ่าเด็กผู้ชายทั้งหมด | The quotation is exact THSV, whose Matthew 2:16 carries ไปฆ่า, and the print opens it at the same place.
 {SJ 33.6} | Luke 2:48, 49. | (ลูกา 2:49 TKJV) | The translator moved (ลูกา 2:48) to Mary's words in {SJ 33.5}, so each quotation carries its own verse and version; the REF verses finding of sj_refcheck.py is expected.
+{SJ 39.6} | His voice joined the song | ทรงเปล่งพระสุรเสียง | The translator kept ทรง: the birds are singing just before, and ทรง shows at once that the next voice is Christ's.
 {SJ 41.3} | The kingdom of God is at hand | เวลากำหนดมาถึงแล้วและ | "The problem of not including the beginning, renders the remainder of the verse non-grammatical."
 {SJ 42.6} | Matthew 3:16, 17. | (มัทธิว 3:17) | The author's citation covers {SJ 42.4} to {SJ 42.6}; each Thai quotation carries its own verse, as at {SJ 33.6}; the REF verses finding of sj_refcheck.py is expected.
 {SJ 43.7} | depart from the will of His Father | พระประสงค์ของพระบิดา | THSV writes พระประสงค์ where Christ does the will of the One who sent Him, ยอห์น 4:34 and 6:38.
@@ -43,9 +44,13 @@
 {SJ 142.3} | the right to become the advocate for men | ในการทูลแก้ต่างแทนมนุษย์ | The translator chose the verb form of the Advocate row's ผู้ทูลแก้ต่าง; แทน makes Christ man's representative before the Father.
 {SJ 142.6} | above the head of Jesus | เหนือศีรษะของพระเยซู | The translator kept it: Thai can give Christ's head the royal or the plain word, ศีรษะ reads well here, and it varies the word for His head, which is พระเศียร at 6 other sites.
 {SJ 145.2} | when they awake to realize the burden of their guilt | เมื่อเขาตระหนักว่า | The translator kept the sentence without a word of waking after rereading it: the Thai gives the better nuance, and จะต้องพินาศ already shows that the waking comes after death, at the end.
+{SJ 146.3} | He sent up the despairing cry | ทรงเปล่งพระสุรเสียง | The translator kept ทรง: the moment is solemn, and PP 304.3 has the same form.
 {SJ 146.5} | the fierce lightnings of God's wrath | ฟ้าแลบอันเดือดดาลแห่งพระพิโรธของพระเจ้า | The translator kept it: the lightning stands for God's wrath, so a word of fury on it is within the author's literary range.
+{SJ 146.6} | Jesus cried | พระเยซูเปล่งพระสุรเสียง | The translator kept it without ทรง, THSV's usual form; the rest of the sentence stays open to the later rounds.
 {SJ 146.10} | Creation seemed to be breaking into atoms | ธรรมชาติที่พระเจ้าทรงสร้าง | The translator kept it: ธรรมชาติ fits the physical scene and echoes "Nature itself" at SJ 145.4; ที่พระเจ้าทรงสร้าง keeps the Maker.
+{SJ 147.1} | the holy from the most holy place | ห้องบริสุทธิ์กับห้องบริสุทธิ์ที่สุด | The translator chose TH1940's simple names: the book is handed to readers who are not Christians.
 {SJ 147.4} | the sons of Adam | มนุษย์ทั้งหลายผู้สืบเชื้อสายจากอาดัม | The translator kept it: no message is lost, and the wording is clear to a reader who is not a Christian.
+{SJ 147.4} | the Saviour cried | ทรงเปล่งพระสุรเสียง | The translator kept ทรง: it separates the title พระผู้ช่วยให้รอด from the verb.
 {SJ 149.4} | Joseph went boldly to Pilate | ตรงเข้าไปหาปีลาต | The boldness faces Joseph's own council, as SJ 150.2 tells; a courage word here would make Pilate the one braved.
 {SJ 150.3} | these rich and honored men | มหาเศรษฐี | The translator kept it: both men stood among the richest in Jerusalem.
 {SJ 150.5} | a new tomb hewn in a rock | อุโมงค์ฝังศพเจาะใหม่ | The translator kept it: เจาะ with อุโมงค์ already says the tomb was cut into stone.
