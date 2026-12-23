@@ -59,4 +59,7 @@
 {SJ 166.4} | These are Christ's witnesses | นี่คือการเป็นพยานเพื่อพระคริสต์ | The translator kept it: the activity is the point, since the paragraph tells what every believer can do; the people are clear from ทุกคน in the sentence before it, so the closing sentence needs no subject.
 {SJ 175.1} | Behold, He is in the secret chambers | “พระองค์อยู่ที่ห้องชั้นใน” | The words paraphrase Matthew 24:26, and the ดู reference sends the reader to the verse.
 {SJ 176.4} | Again thousands believed | คนจำนวนมาก | "Thousands" is the author's word for a great many people, not a count.
+{SJ 177.5} | faultless before the presence of His glory with exceeding joy | (ยูดา 24 TNCV) | sj_refcheck.py does not read this citation. The quotation matches TNCV; compare it by hand each round and report only a difference.
+{SJ 179.2} | to execute judgment upon all | (ยูดา 14–15) | sj_refcheck.py does not read this citation. The quotation matches THSV; compare it by hand each round and report only a difference.
 {SJ 184.8} | There the heavenly Shepherd leads His flock | เหมือนดังผู้เลี้ยงแกะนำฝูงแกะของตน | The simile is literature; the title written in would read as a clunky textbook.
+{SJ 185.6} | Isaiah 62:3; 21:11, 24 | วิวรณ์ 21:11, 24 TNCV | The English citation is a misprint for Revelation. The Thai citation is right and takes no footnote.
