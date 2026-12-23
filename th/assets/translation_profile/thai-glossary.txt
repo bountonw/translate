@@ -28,6 +28,8 @@
 | reason (sanity: losing one's reason, bereft of reason) | สติ / เสียสติ / ไร้สติ | Sanity, not logic; TNCV writes สติสัมปชัญญะ. ดาเนียล 4:36, PP 389.2, PP 643.1 |
 | inspiration | การดลใจจากพระเจ้า / ทรงดลใจ | Noun and verb. PP 117.2, PP 708.6 |
 | Bible, Scripture, the Scriptures | พระคัมภีร์ | พระคริสตธรรมคัมภีร์ stands when found. MB 25.2, PP 114.1, SC 106.2 |
+| Old Testament (the Scriptures before Christ) | พระคัมภีร์เดิม / พระคัมภีร์ภาคพันธสัญญาเดิม / พระคัมภีร์พันธสัญญาเดิม | [CHECK] Keep พระคัมภีร์ in the name; พันธสัญญาเดิม alone is the old covenant; quotations follow their version. ฮีบรู 8:13, 2 โครินธ์ 3:14, MB 57.2, MB 70.2, MB 76.2, PP 113.4, SJ 163.9, SJ 164.1 |
+| New Testament (the Scriptures after Christ) | พระคัมภีร์ใหม่ / พระคัมภีร์ภาคพันธสัญญาใหม่ / พันธสัญญาใหม่ | [CHECK] Pairs พระคัมภีร์เดิม; พันธสัญญาใหม่ stands where a book is plain, and in ลูกา 22:20. MB 64.1, MB 76.2, PP 113.4, PP 147.1, SJ 98.2 |
 | authority (of Scripture, of God's word) | สิทธิอำนาจ / อำนาจ | [CHECK] สิทธิอำนาจ first, where อำนาจ could read as power; มาจากพระเจ้า stands for divine authority. SC 108.2, SC 111.1, PP 114.1, SC 107.1 |
 | authority (of God, of Christ, of heaven, of God's law) | อำนาจ / อำนาจอธิปไตย / สิทธิอำนาจ | การปกครองของพระเจ้า, บังคับใช้ and obedience recasts stand; human authority falls outside. PP 69.1, PP 37.1, PP 71.1, PP 42.4, MB 49.3 |
 | skeptic | นักสงสัย / คนที่สงสัย / ความสงสัย | The person, then the attitude. PP 114.1, SC 107.1 |
@@ -41,9 +43,10 @@
 | I AM (Christ's capitalised sayings; the author's own I AM sentences) | เราเป็น | [CHECK] Opens the saying; a quotation takes a version that opens เราเป็น, as THSV does. ยอห์น 10:11, ยอห์น 6:51, ยอห์น 14:6, DA 24.3 |
 | existence (of God) | การทรงพระชนม์อยู่ / การมีอยู่ | ของพระเจ้า or ของพระองค์ follows as the sentence needs; other existence is recast or takes การมีอยู่. PP 113.3, SC 63.2, SC 105.2 |
 | testimony | หลักฐาน / คำยืนยัน / เป็นพยาน | No fixed form; เป็นพยาน where a life or conduct bears witness. SC 89.3, PP 77.1, SC 83.1 |
+| witness, witnesses (one who testifies: Christ's witnesses, a witness in court, a thing that testifies) | พยาน / เป็นพยาน / สักขีพยาน / ประจักษ์พยาน | เพื่อ names whom, ถึง what; สักขีพยาน for those who saw, as THSV Acts; recasts stand. กิจการ 1:8, MB 34.1, PP 82.1, PP 83.2, PP 84.2, PP 134.2, SJ 164.1, SJ 165.8, SJ 166.4 |
 | Sermon on the Mount | คำเทศนาบนภูเขา | MB's title and SJ agree. MB vii.1, SJ 60.2 |
 | great white throne | พระที่นั่งใหญ่สีขาว | MB 90.2 |
-| resurrection | การฟื้นจากความตาย / การเป็นขึ้นมาจากความตาย | The doctrine; royal ฟื้นพระชนม์ / คืนพระชนม์ for Christ's own rising. PP 478.4, MB 129.2, SC 106.2 |
+| resurrection, risen Saviour, risen Lord, risen Christ | ฟื้นจากความตาย / เป็นขึ้นมาจากความตาย / เป็นขึ้นจากความตาย / คืนพระชนม์ / ฟื้นคืนพระชนม์ / ฟื้นพระชนม์ | [CHECK] พระชนม์ forms for Christ only; His verb takes ทรง or พระชนม์; plain nouns stand. กิจการ 2:31, โรม 1:4, MB 129.2, MB 137.1, PP 202.4, PP 478.4, SC 106.2 |
 | take up His life again, take it again (Christ's life: John 10:17–18) | รับชีวิตนั้นคืนมาอีก / รับคืนมาอีก | [CHECK] THSV's words; ทรง and ของพระองค์ may join them in narration. ยอห์น 10:17, ยอห์น 10:18 |
 | first day of the week (Sunday) | วันต้นสัปดาห์ / วันอาทิตย์ / วันแรกของสัปดาห์ | TNCV, TKJV, TH1971 วันต้นสัปดาห์; THSV mostly วันอาทิตย์; quotations keep their version. มัทธิว 28:1, มาระโก 16:2, 1 โครินธ์ 16:2 |
 | assurance (felt certainty) | ความมั่นใจ | SC 53.2, PP 466.3 |
@@ -102,6 +105,7 @@
 | holiness | ความบริสุทธิ์ / ชีวิตที่บริสุทธิ์ | [CHECK] The pair "purity and holiness" may take ความสะอาดบริสุทธิ์. MB 10.2, SC 14.3, SC 97.2 |
 | apostle | อัครทูต | [CHECK] อัครสาวก is the older Bible's word and is not used from now on. MB 137.1 |
 | adoration, adore | เคารพบูชา / บูชารัก / เทิดทูนบูชา / บูชา / นมัสการ | [CHECK] Worship may take these too; รักและเทิดทูน stands. PP 36.3, PP 91.2, PP 63.3, SC 89.1 |
+| homage (due to God or Christ; claimed by kings, powers, Satan) | เทิดทูน / นมัสการ / เคารพ / ก้มกราบ / ก้มคำนับ / ถวายสักการะ | [CHECK] Adoration and reverence are synonyms; their forms serve wherever the sentence allows. มัทธิว 28:9, MB 14.2, MB 69.2, PP 35.2, PP 36.2, PP 37.1, PP 245.3, SJ 160.9 |
 | sons of God, children of God, His children | บุตรของพระเจ้า / บุตรพระเจ้า / ลูกของพระเจ้า / ลูกๆ ของพระเจ้า | [CHECK] บุตร after เป็น and in teaching; ลูก, ลูกๆ under verbs of care; quotations follow version. SC 43.4, SC 85.3, SC 15.1 |
 | heavenly King, King of heaven | องค์ราชันแห่งฟ้าสวรรค์ / พระราชาแห่งสวรรค์ / พระมหากษัตริย์แห่งสวรรค์ | [CHECK] SC 15.2, PP 214.1, PP 324.2 |
 | redeem, redemption | ทรงไถ่ / ไถ่ / การไถ่ / การทรงไถ่ / ค่าไถ่ / ไถ่บาป | [CHECK] PP 63.2, PP 69.2, PP 63.3, MB 20.1, PP 68.1, PP 137.1 |
@@ -270,7 +274,7 @@
 | Comforter (John 14–16) | องค์ผู้ช่วย / องค์พระผู้ช่วย / พระผู้ช่วย | THSV's title; TKJV ผู้ปลอบประโลมใจ and TNCV ที่ปรึกษา stand inside their own quotations. ยอห์น 14:26 THSV, SC 74.1 |
 | Author and Finisher of our faith (Hebrews 12:2) | ผู้เบิกทางความเชื่อ และผู้ทรงทำให้ความเชื่อนั้นสมบูรณ์ / ผู้ริเริ่มความเชื่อ | THSV's pair in a quotation; ผู้ริเริ่ม (TKJV) in prose allusion. ฮีบรู 12:2, SC 69.1 |
 | atmosphere (of grace, of heaven, figurative) | บรรยากาศ | อากาศ where the air itself is meant. SC 68.1, SC 99.4, MB |
-| ascension (of Christ), ascend to heaven, ascended again | เสด็จขึ้นสู่สวรรค์ / เสด็จขึ้นสวรรค์ / การเสด็จขึ้นสู่สวรรค์ / เสด็จกลับสู่สวรรค์ | [CHECK] Noun is the third form; เสด็จกลับสู่สวรรค์ where the English says again; เสด็จสู่สวรรค์ stands when found. กิจการ 1:11, MB 3.1, SC 73.2, SC 61.2 |
+| ascension (of Christ), ascend to heaven, ascended again | เสด็จขึ้นสู่สวรรค์ / เสด็จขึ้นสวรรค์ / เสด็จขึ้นไปยังสวรรค์ / การเสด็จขึ้นสู่สวรรค์ / เสด็จกลับสู่สวรรค์ | [CHECK] Noun การเสด็จขึ้นสู่สวรรค์; เสด็จกลับสู่สวรรค์ where the English says again; เสด็จสู่สวรรค์ stands when found. กิจการ 1:11, MB 3.1, SC 73.2, SC 61.2, SJ 165.7 |
 | more than conqueror (Romans 8:37) | มีชัยเหลือล้น | [CHECK] THSV's phrase, found only at this verse; THA-ERV's ได้รับชัยชนะอันยิ่งใหญ่ stands when found. โรม 8:37, SC 71.2 |
 | conqueror (Christ, the believer) | ผู้พิชิต / ทรงมีชัย / ชัยชนะ | [CHECK] The Bibles' heading word for the triumphal entry; a verb or noun recast stands. MB 30.2, PP 69.3, PP 77.1, PP 475.3 |
 | conqueror, conquerors (in war) | ผู้พิชิต / ผู้มีชัย / ผู้ชนะ | Human victor; free choice, and a recast naming the enemy stands. MB 5.1, PP 135.1, PP 743.1 |
@@ -585,7 +589,7 @@
 | linen (cloth, sheet, garments) | ผ้าป่าน | [CHECK] THSV, TKJV, TH1971; ผ้าลินิน, from TNCV, TCV and THA-ERV, only inside their quotations. ยอห์น 19:40, มาระโก 15:46, PP 221.2 |
 | body (Christ's, after death) | พระศพ / ร่าง | พระศพ as THSV; ร่าง as TNCV at มัทธิว 28:6 and NTV; never bare ศพ. มัทธิว 27:58, ยอห์น 19:38, ลูกา 24:3, มัทธิว 28:6, PP 475.3 |
 | head (Christ's or God's, the body; not Christ as Head of the church) | พระเศียร / ศีรษะ | พระเศียร in narration; ศีรษะ in or echoing His own words, and stands where found. มัทธิว 27:37, ยอห์น 19:30, มัทธิว 8:20, ลูกา 7:46, ดาเนียล 7:9, PP 107.1 |
-| embalm, embalming (preserving a body: Egypt's, as Jacob's and Joseph's; the Jewish wrapping with spices) | อาบยารักษาศพ / รักษาศพ | อาบยารักษาศพ for Egypt's embalming; รักษาศพ for the Jewish wrapping with spices. ปฐมกาล 50:2, ปฐมกาล 50:26, PP 240.2 |
+| embalm, embalming (preserving a body: Egypt's, as Jacob's and Joseph's; the Jewish wrapping with spices) | อาบยารักษาศพ / รักษาศพ / ชโลมพระศพ | อาบยารักษาศพ for Egypt's embalming; รักษาศพ for the Jewish wrapping with spices; ชโลมพระศพ for the women's spices, มาระโก 16:1. ปฐมกาล 50:2, ปฐมกาล 50:26, PP 240.2, SJ 157.3 |
 | myrrh | มดยอบ | Every Thai version at ยอห์น 19:39. ยอห์น 19:39, มัทธิว 2:11 |
 | aloes (the fragrant wood of John 19:39) | กฤษณา | [CHECK] 8 of 10 Thai versions; never ว่าน, a bulb herb. ยอห์น 19:39 |
 | spices, sweet spices (for burial and anointing) | เครื่องหอม | [CHECK] All 10 Thai versions at ยอห์น 19:40; เครื่องเทศ is cooking spice. ยอห์น 19:40, ลูกา 23:56 |
@@ -757,6 +761,7 @@
 | Herodians | กลุ่มผู้สนับสนุนเฮโรด | [CHECK] TNCV มัทธิว 22:16, มาระโก 3:6, 12:13; THSV พวกเฮโรด, พรรคพวกของเฮโรด |
 | Herodias | นางเฮโรเดียส | [CHECK] THSV มัทธิว 14:3; นาง at 5 of its 6 verses |
 | Mary (mother of Jesus) | มารีย์ / นางมารีย์ | [CHECK] Bare in her own story, as โยเซฟ; นางมารีย์ where a passage refers back to her. ลูกา 2:5, SJ 13.1, SJ 13.2 |
+| Mary Magdalene | มารีย์ชาวมักดาลา | [CHECK] THSV's form. มาระโก 16:1, SJ 159.1 |
 | Simeon (son of Jacob; the old man of Luke 2:25) | สิเมโอน | [CHECK] THSV's spelling for both men. ลูกา 2:25, PP 204.3, SJ 19.3 |
 | Anna (the prophetess, Luke 2:36) | อันนา | [CHECK] THSV's spelling; whether นาง goes before it is judged in context. ลูกา 2:36, SJ 19.3 |
 | Baal, Baalim | บาอัล / พระบาอัล | [CHECK] Every version บาอัล; THSV พระบาอัล for the god, 99 of 157 sites; ผู้วินิจฉัย 2:11 พระบาอัลทั้งหลาย |
@@ -781,6 +786,9 @@
 | Beelzebub, the prince of the devils | เบเอลเซบูล / เบเอลเซบูลผู้เป็นนายผี | [CHECK] THSV's spelling and title; TNCV writes เบเอลเซบุบ. มัทธิว 12:24, SJ 130.1 |
 | Cyrene, Cyrenian (Simon of Cyrene) | ไซรีน / ชาวไซรีน | [CHECK] THSV's spelling, มัทธิว 27:32; TH1940 writes กุเรเน. SJ 139.4 |
 | Belshazzar | เบลชัสซาร์ | [CHECK] THSV's spelling, ดาเนียล 5:1; TNCV, TKJV and TH1971 agree. SJ 147.1 |
+| Emmaus | เอมมาอูส | [CHECK] THSV's spelling. ลูกา 24:13, SJ 161.1 |
+| Cleopas | เคลโอปัส | [CHECK] THSV's spelling. ลูกา 24:18, SJ 163.2 |
+| Thomas (the apostle) | โธมัส | [CHECK] THSV's spelling. ยอห์น 20:28, SJ 165.4 |
 
 ## 3. Spelling
 
