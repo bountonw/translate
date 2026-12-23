@@ -61,5 +61,8 @@
 {SJ 176.4} | Again thousands believed | คนจำนวนมาก | "Thousands" is the author's word for a great many people, not a count.
 {SJ 177.5} | faultless before the presence of His glory with exceeding joy | (ยูดา 24 TNCV) | sj_refcheck.py does not read this citation. The quotation matches TNCV; compare it by hand each round and report only a difference.
 {SJ 179.2} | to execute judgment upon all | (ยูดา 14–15) | sj_refcheck.py does not read this citation. The quotation matches THSV; compare it by hand each round and report only a difference.
+{SJ 181.5} | the heavens and the earth, which are now, by the same word are kept in store | ในปัจจุบันก็เก็บรักษาไว้ | The sentence reads better without THSV's space.
 {SJ 184.8} | There the heavenly Shepherd leads His flock | เหมือนดังผู้เลี้ยงแกะนำฝูงแกะของตน | The simile is literature; the title written in would read as a clunky textbook.
+{SJ 185.3} | There, | “ถิ่นทุรกันดารและพื้นดินแห้งแล้งจะยินดี | {SJ 184.8} already sets the place, and a lead-in on one of four quotation paragraphs suggests a turn in the thought.
 {SJ 185.6} | Isaiah 62:3; 21:11, 24 | วิวรณ์ 21:11, 24 TNCV | The English citation is a misprint for Revelation. The Thai citation is right and takes no footnote.
+{SJ 185.6} | the glorified new earth | โลกนี้หลังจากที่ถูกสร้างขึ้นใหม่ | โลกนี้ makes clear that this same earth is made new.
