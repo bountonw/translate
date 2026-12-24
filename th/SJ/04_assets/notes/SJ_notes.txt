@@ -1,0 +1,69 @@
+# SJ — wordings kept on purpose, sorted by anchor: {SJ ###.#} | English words | Thai span | reason
+{SJ 12.3} | Tell me the story simply, as to a little child. | (เพลงสรรเสริญเลขที่ 77) | A hymn number, not a Bible reference; the unknown-book finding of sj_refcheck.py is a false alarm.
+{SJ 12.3} | has been put into the language of the young | แล้วถ่ายทอดออกมาเป็นภาษาที่เด็กๆ เข้าใจได้ง่าย | "Obviously the victorian passive. The author put it in simple English."
+{SJ 13.1} | the home of Joseph and Mary | บ้านของโยเซฟและมารีย์ | "We didn't use นายโยเซฟ."
+{SJ 13.2} | Mary, who went with her husband | มารีย์เดินทางไปพร้อมกับสามี | "This is the actual story of Joseph and Mary. ... If we referred back to Mary we would use นาง."
+{SJ 13.3} | How she longed for a comfortable place | มารีย์หวังจะได้ห้องพักที่สะดวกสบาย | "This is the actual story of Joseph and Mary."
+{SJ 13.4} | Joseph and Mary possessed little | โยเซฟและมารีย์มีทรัพย์สมบัติทางโลกเพียงเล็กน้อย | "We didn't use นายโยเซฟ."
+{SJ 17.1} | Joseph and Mary were Jews | โยเซฟและมารีย์เป็นชาวยิว | "We didn't use นายโยเซฟ."
+{SJ 19.1} | Joseph and Mary brought Jesus | โยเซฟและมารีย์พาพระเยซู | "We didn't use นายโยเซฟ."
+{SJ 19.1} | in Joseph and Mary the priest saw nothing different | โยเซฟและมารีย์มีอะไรแตกต่าง | "We didn't use นายโยเซฟ."
+{SJ 20.2} | Mary, the mother of Jesus, pondered | มารีย์มารดาของพระเยซูใคร่ครวญ | "This is the actual story of Joseph and Mary."
+{SJ 23.1} | These wise men were philosophers. | นักปราชญ์เหล่านั้นเป็นผู้คงแก่เรียน | The paragraph says the men studied nature and the stars, and เรียน leads into the words for study that follow.
+{SJ 24.3} | the heavenly Friend who has given them every blessing | พระเยซูผู้เป็นพระสหายผู้ประทานพระพรทั้งสิ้น | พระสหาย beside เพื่อนๆ already marks the Friend as divine.
+{SJ 27.2} | sent soldiers to kill “all the children | ให้ออก “ไปฆ่าเด็กผู้ชายทั้งหมด | The quotation is exact THSV, whose Matthew 2:16 carries ไปฆ่า, and the print opens it at the same place.
+{SJ 33.6} | Luke 2:48, 49. | (ลูกา 2:49 TKJV) | The translator moved (ลูกา 2:48) to Mary's words in {SJ 33.5}, so each quotation carries its own verse and version; the REF verses finding of sj_refcheck.py is expected.
+{SJ 39.6} | His voice joined the song | ทรงเปล่งพระสุรเสียง | The translator kept ทรง: the birds are singing just before, and ทรง shows at once that the next voice is Christ's.
+{SJ 41.3} | The kingdom of God is at hand | เวลากำหนดมาถึงแล้วและ | "The problem of not including the beginning, renders the remainder of the verse non-grammatical."
+{SJ 42.6} | Matthew 3:16, 17. | (มัทธิว 3:17) | The author's citation covers {SJ 42.4} to {SJ 42.6}; each Thai quotation carries its own verse, as at {SJ 33.6}; the REF verses finding of sj_refcheck.py is expected.
+{SJ 43.7} | depart from the will of His Father | พระประสงค์ของพระบิดา | THSV writes พระประสงค์ where Christ does the will of the One who sent Him, ยอห์น 4:34 and 6:38.
+{SJ 47.8} | pay homage to the principles of evil | หลักการแห่งอำนาจชั่วร้าย | อำนาจ gives the bow a power to bow to and changes no meaning; ruled at terms, not a qa1 or qa2 finding.
+{SJ 62.2} | meek and lowly spirit | มีความอ่อนน้อมถ่อมตน | อ่อนน้อมถ่อมตน carries meek and lowly as one idiom, and the next sentence states the gentleness.
+{SJ 65.4} | brought him to an inn | พาไปยังโรงแรม | "Nine of the ten versions write โรงแรม at Luke 10:34."
+{SJ 67.1} | taught His disciples to keep it | ทรงสอนเหล่าสาวกของพระองค์ให้ถือรักษาด้วย | Kept for variety.
+{SJ 71.1} | when He came to be baptized by John the Baptist | หายอห์นเพื่อรับบัพติศมาจากท่าน | The verb รับบัพติศมา already names John's role, so the title would repeat บัพติศมา; the wording follows NTV at มัทธิว 3:13.
+{SJ 76.8} | So the care of the Saviour-Shepherd is not for those only who are in the fold. | ผู้เลี้ยงแกะไม่ได้ดูแลเฉพาะแกะที่อยู่ในคอกเท่านั้น | "The issue was resolved in the preceding clause": พระผู้ช่วยให้รอดทรงเป็นพระผู้เลี้ยงเช่นนี้แหละ names the Saviour as the shepherd.
+{SJ 77.6} | every wanderer from the fold | ทุกคนที่หลงไปจากคอก | ทุกคน keeps "every" and จากคอก keeps "from the fold"; the wanderer row's forms would drop one of them.
+{SJ 79.4} | the widow's son at Nain | บุตรชายของหญิงม่ายที่หมู่บ้านนาอิน | The author calls Nain "the village of Nain" at {DA 318.1}, and Nain was a village in size; the Bibles' เมือง follows Luke's word for town.
+{SJ 87.9} | the Redeemer | พระผู้ไถ่ของโลก | ของโลก names whom He redeems and adds no new claim.
+{SJ 104.8} | He had lost the presence of His Father. | พระองค์ไม่สามารถสัมผัสได้ถึงการสถิตอยู่ด้วยของพระบิดา | No satisfactory proposal was given.
+{SJ 105.4} | His beams of light, love, and glory | แสงรัศมีแห่งความรัก | All three parts are there idiomatically.
+{SJ 117.7} | A satanic fury | ความเกรี้ยวกราดเยี่ยงปีศาจ | The translator ruled that the wording stands; do not raise it again.
+{SJ 119.2} | sell his Lord | พระอาจารย์ | The translator kept it: Judas was Christ's disciple, so พระอาจารย์ names the bond he betrayed.
+{SJ 121.1} | his guilty conscience | ความรู้สึกผิดที่ฟ้องเขาอยู่ | A guilty conscience is guilt, and ที่ฟ้องเขาอยู่ gives it the conscience's work of accusing.
+{SJ 121.3} | his Lord's betrayal | การทรยศพระอาจารย์ของตน | The translator kept it: Judas was Christ's disciple, so พระอาจารย์ names the bond he betrayed.
+{SJ 122.5} | Calvary | คาลวารี | The clause that follows, ซึ่งเป็นสถานที่ที่พวกเขาจะตรึงพระองค์บนไม้กางเขน, tells the reader what Calvary is.
+{SJ 123.6} | And they began to accuse Him, saying | ฟ้องขึ้นว่า | The translator chose it: ขึ้น marks the start of speaking, as in พูดขึ้นว่า, and so carries "began".
+{SJ 125.3} | Render therefore unto Caesar | “ของของซีซาร์จงถวายแด่ซีซาร์” | The English keeps "therefore" only because it quotes the sentence from its start; Thai has no such need, and เพราะฉะนั้น does not fit the flow of the chapter here.
+{SJ 126.1} | he saw that his soul was stirred by conviction | ท่านเห็นตัวเองชัดเจนและรู้อยู่แก่ใจว่าตนผิด | The translator chose this idiomatic recast over the forms of the row "conviction of sin": "It need to read well and the reader needs to get it."
+{SJ 127.1} | a heathen judge | ผู้พิพากษาที่เป็นคนนอกศาสนา | The translator ruled that the wording stands; the Thai and Lao glossaries settle heathen; do not raise it again.
+{SJ 127.3} | the censure of the Roman government | อำนาจการปกครองของโรม | The translator's own wording, given when asked whether โรม or โรมัน stands here; do not raise it again.
+{SJ 134.5} | He was a degraded ruffian and a murderer. | ซึ่งเป็นอันธพาลและฆาตกร | The translator kept it: อันธพาล already names a vile man, and no fact changes.
+{SJ 138.9} | hide us from the face of Him | จงซ่อนเราไว้ให้พ้นจาก | The translator kept it without the space THSV prints after จงซ่อนเราไว้; the reading does not change.
+{SJ 139.4} | compelled to carry the cross to Calvary | แบกกางเขนแทนพระเยซูไปยังคาลวารี | The translator kept the bare name: the cross stands in the same clause, so the reader knows the place.
+{SJ 142.3} | the right to become the advocate for men | ในการทูลแก้ต่างแทนมนุษย์ | The translator chose the verb form of the Advocate row's ผู้ทูลแก้ต่าง; แทน makes Christ man's representative before the Father.
+{SJ 142.6} | above the head of Jesus | เหนือศีรษะของพระเยซู | The translator kept it: Thai can give Christ's head the royal or the plain word, ศีรษะ reads well here, and it varies the word for His head, which is พระเศียร at 6 other sites.
+{SJ 145.2} | when they awake to realize the burden of their guilt | เมื่อเขาตระหนักว่า | The translator kept the sentence without a word of waking after rereading it: the Thai gives the better nuance, and จะต้องพินาศ already shows that the waking comes after death, at the end.
+{SJ 146.3} | He sent up the despairing cry | ทรงเปล่งพระสุรเสียง | The translator kept ทรง: the moment is solemn, and PP 304.3 has the same form.
+{SJ 146.5} | the fierce lightnings of God's wrath | ฟ้าแลบอันเดือดดาลแห่งพระพิโรธของพระเจ้า | The translator kept it: the lightning stands for God's wrath, so a word of fury on it is within the author's literary range.
+{SJ 146.6} | Jesus cried | พระเยซูเปล่งพระสุรเสียง | The translator kept it without ทรง, THSV's usual form; the rest of the sentence stays open to the later rounds.
+{SJ 146.10} | Creation seemed to be breaking into atoms | ธรรมชาติที่พระเจ้าทรงสร้าง | The translator kept it: ธรรมชาติ fits the physical scene and echoes "Nature itself" at SJ 145.4; ที่พระเจ้าทรงสร้าง keeps the Maker.
+{SJ 147.1} | the holy from the most holy place | ห้องบริสุทธิ์กับห้องบริสุทธิ์ที่สุด | The translator chose TH1940's simple names: the book is handed to readers who are not Christians.
+{SJ 147.4} | the sons of Adam | มนุษย์ทั้งหลายผู้สืบเชื้อสายจากอาดัม | The translator kept it: no message is lost, and the wording is clear to a reader who is not a Christian.
+{SJ 147.4} | the Saviour cried | ทรงเปล่งพระสุรเสียง | The translator kept ทรง: it separates the title พระผู้ช่วยให้รอด from the verb.
+{SJ 149.4} | Joseph went boldly to Pilate | ตรงเข้าไปหาปีลาต | The boldness faces Joseph's own council, as SJ 150.2 tells; a courage word here would make Pilate the one braved.
+{SJ 150.3} | these rich and honored men | มหาเศรษฐี | The translator kept it: both men stood among the richest in Jerusalem.
+{SJ 150.5} | a new tomb hewn in a rock | อุโมงค์ฝังศพเจาะใหม่ | The translator kept it: เจาะ with อุโมงค์ already says the tomb was cut into stone.
+{SJ 153.1} | the Roman seal | ตราประทับของทางการโรม | The translator kept it: ทางการ takes the country's name in Thai, as for "the Roman government" at SJ 127.3.
+{SJ 160.8} | Touch Me not | อย่าหน่วงเหนี่ยวเราไว้ | The translator kept THSV against a finding that the words miss the refusal of homage in SJ 160.9: "Your point is nonsensical."
+{SJ 166.4} | These are Christ's witnesses | นี่คือการเป็นพยานเพื่อพระคริสต์ | The translator kept it: the activity is the point, since the paragraph tells what every believer can do; the people are clear from ทุกคน in the sentence before it, so the closing sentence needs no subject.
+{SJ 175.1} | Behold, He is in the secret chambers | “พระองค์อยู่ที่ห้องชั้นใน” | The words paraphrase Matthew 24:26, and the ดู reference sends the reader to the verse.
+{SJ 176.4} | Again thousands believed | คนจำนวนมาก | "Thousands" is the author's word for a great many people, not a count.
+{SJ 177.5} | faultless before the presence of His glory with exceeding joy | (ยูดา 24 TNCV) | sj_refcheck.py does not read this citation. The quotation matches TNCV; compare it by hand each round and report only a difference.
+{SJ 179.2} | to execute judgment upon all | (ยูดา 14–15) | sj_refcheck.py does not read this citation. The quotation matches THSV; compare it by hand each round and report only a difference.
+{SJ 181.5} | the heavens and the earth, which are now, by the same word are kept in store | ในปัจจุบันก็เก็บรักษาไว้ | The sentence reads better without THSV's space.
+{SJ 182.2} | crowding to theaters, horse races, gambling hells | ต่างแห่กันไปหาความบันเทิงและมัวเมาในการพนัน | The list is general on purpose: naming the three places would date the book and make it unrelatable.
+{SJ 184.8} | There the heavenly Shepherd leads His flock | เหมือนดังผู้เลี้ยงแกะนำฝูงแกะของตน | The simile is literature; the title written in would read as a clunky textbook.
+{SJ 185.3} | There, | “ถิ่นทุรกันดารและพื้นดินแห้งแล้งจะยินดี | {SJ 184.8} already sets the place, and a lead-in on one of four quotation paragraphs suggests a turn in the thought.
+{SJ 185.6} | Isaiah 62:3; 21:11, 24 | วิวรณ์ 21:11, 24 TNCV | The English citation is a misprint for Revelation. The Thai citation is right and takes no footnote.
+{SJ 185.6} | the glorified new earth | โลกนี้หลังจากที่ถูกสร้างขึ้นใหม่ | โลกนี้ makes clear that this same earth is made new.
