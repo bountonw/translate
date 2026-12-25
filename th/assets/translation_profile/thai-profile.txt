@@ -16,12 +16,13 @@ Read this file and thai-glossary.txt before drafting or auditing Thai. Where the
 
 ## 2. Bible versions and citations
 
-2.A. Each book sets its own default version, and an unlabelled citation in that book means its default. SC: THSV. PP: TH1971. MB: THSV.
+2.A. Each book sets its own default version, and an unlabelled citation in that book means its default. SC: THSV. PP: TH1971. MB: THSV. SJ: THSV.
 2.B. Every other version is labelled after the reference, as (สดุดี 145:15, 16 TNCV). Labels in use: THSV, TNCV, TKJV, TH1940, TH1971, THA-ERV, TCV, NTV, TCL, TFB.
 2.C. Which version a quotation uses is decided at each site for what the paragraph needs; one verse may sit in two versions in one paragraph.
 2.C.1. Where two versions serve the passage equally, prefer the one that does not write พระยาห์เวห์; THSV's พระยาห์เวห์ stands where THSV is the version the passage needs.
 2.D. A citation sits in parentheses where it fits the flow of the sentence, often at the paragraph end; where a parenthesis would break the flow it is worked into the prose or left as a footnote. A reference the reader is sent to rather than quoted opens with ดู.
 2.E. Book names as THSV prints them. A verse range, two verses in a row included, takes an en dash, as ลูกา 18:10–14; verses in a list are separated by a comma and a space; citations of several books are separated by semicolons, as (อพยพ 34:6–7 TNCV; โยนาห์ 4:2; มีคาห์ 7:18 TCV).
+2.E.1. SJ: two verses in a row take the en dash where one quotation runs across both or a ดู reference points to both, and the comma where they are quoted separately.
 2.F. A quotation follows its version word for word: restore any word dropped, added or changed inside it. Judge a trim at either end with its lead-in sentence: it stands where it matches the English trim or serves the flow losing no meaning, else raise it.
 2.G. Spelling inside a quotation follows the book's own spelling, not the version's; for example, คนคนเดียว where THSV prints คนๆ เดียว.
 2.H. A phrase translated from the KJV inside a quotation that otherwise follows a Thai version keeps that version's citation and takes a footnote after the closing quotation mark, before the citation, naming the phrase and its source; a quotation translated whole from the KJV carries the source in the version slot of its citation. The first such note in a book reads แปลตามพระคัมภีร์ฉบับ KJV, as “ความเชื่อของพระบุตร”: แปลตามพระคัมภีร์ฉบับ KJV; every later one in the book reads แปลตามฉบับ KJV, as (ยอห์น 6:63 แปลตามฉบับ KJV).
@@ -30,7 +31,7 @@ Read this file and thai-glossary.txt before drafting or auditing Thai. Where the
 
 3.A. Western numerals only.
 3.B. No invisible characters. Line breaking is decided at typesetting time from the template's word dictionary, never in a manuscript.
-3.C. Thai punctuation is Thai: no sentence-final period, and spaces mark phrase and sentence boundaries, so a space is never added or removed without a reason. Whether question marks and exclamation marks are used is decided per book. Quotations take the curly pair “ ”. Speech, thought, imagined speech and a word set apart also take the double pair “ ”; the single pair ‘ ’ stands only inside a double pair; only words quoted from a source carry a citation.
+3.C. Thai punctuation is Thai: no sentence-final period, and spaces mark phrase and sentence boundaries, so a space is never added or removed without a reason. Whether question marks and exclamation marks are used is decided per book. Quotations take the curly pair “ ”. Speech, thought, imagined speech and a word set apart also take the double pair “ ”; the single pair ‘ ’ stands only inside a double pair; only words quoted from a source carry a citation. A quotation spanning paragraphs opens at each paragraph and closes only where it ends.
 3.C.1. ว่า joins the word before it; a space before ว่า stands only where a long phrase separates ว่า from the word it completes and joining would attach ว่า to the wrong word.
 3.D. และ stays closed on both sides unless the clause it joins is long.
 3.D.1. ๆ takes a space after it, unless punctuation follows.
@@ -39,9 +40,11 @@ Read this file and thai-glossary.txt before drafting or auditing Thai. Where the
 ## 4. Register
 
 4.A. Deity takes reverent language and royal vocabulary (ราชาศัพท์), lighter than the Thai Bible versions use it; how heavily a book leans on it is decided per book, and the ruled forms are glossary rows.
+4.A.1. Deity's body takes the common royal words, as พระบาท, พระพักตร์, พระหัตถ์, พระเนตร, and plain words for rarer parts, as เหงื่อ, หน้าผาก, ขมับ, เข่า; head follows its glossary row.
 4.B. Satan and demons take the lowest register: the pronoun is มัน in every narrative timeframe. Lucifer before his fall, where the text names him Lucifer, takes เขา, neither ท่าน nor มัน: he was the highest angel in the universe and not yet the enemy.
 4.B.1. มัน never stands for the Bible or God's word; the noun is repeated or the subject is carried from the clause before.
-4.C. The author and the reader together are เรา; a direct appeal to the reader takes ท่าน; where the author speaks in the first person, each book decides the pronoun, and SC writes ข้าพเจ้า. In a narrative, the men of faith and the prophets and apostles take ท่าน and others take เขา, and a figure may move from เขา to ท่าน as his story turns. A woman takes นาง with her name as her title, and นาง or เธอ as her pronoun.
+4.C. The author and the reader together are เรา; a direct appeal to the reader takes ท่าน; where the author speaks in the first person, each book decides the pronoun, and SC writes ข้าพเจ้า. In a narrative, kings, the men of faith and the prophets and apostles take ท่าน and others take เขา, and a figure may move from เขา to ท่าน as his story turns. A woman takes นาง with her name as her title, and นาง or เธอ as her pronoun.
+4.D. Match one modifier to the strength of the scene; never stack superlatives or intensifiers.
 
 ## 5. Proper nouns
 
